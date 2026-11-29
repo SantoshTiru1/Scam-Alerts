@@ -1,6 +1,52 @@
 {
-  "updated_at": "2026-11-28 14:36 UTC",
+  "updated_at": "2026-11-29 14:37 UTC",
   "history": [
+    {
+      "date": "2026-11-29",
+      "regions": {
+        "India": {
+          "headline": "National Cyber Crime Reporting Advisory",
+          "summary": "Active financial fraud campaigns using malicious APK links and digital arrest threats reported.",
+          "source": "https://cybercrime.gov.in"
+        },
+        "North America": {
+          "headline": "Active Cyber Fraud Campaign Target: North America",
+          "summary": "Phishing threats targeting consumers and online credentials reported across North America.",
+          "source": "https://thehackernews.com"
+        },
+        "South America": {
+          "headline": "Active Cyber Fraud Campaign Target: South America",
+          "summary": "Phishing threats targeting consumers and online credentials reported across South America.",
+          "source": "https://thehackernews.com"
+        },
+        "Europe": {
+          "headline": "Active Cyber Fraud Campaign Target: Europe",
+          "summary": "Phishing threats targeting consumers and online credentials reported across Europe.",
+          "source": "https://thehackernews.com"
+        },
+        "Singapore": {
+          "headline": "Active Cyber Fraud Campaign Target: Singapore",
+          "summary": "Phishing threats targeting consumers and online credentials reported across Singapore.",
+          "source": "https://thehackernews.com"
+        },
+        "China": {
+          "headline": "Active Cyber Fraud Campaign Target: China",
+          "summary": "Phishing threats targeting consumers and online credentials reported across China.",
+          "source": "https://thehackernews.com"
+        },
+        "Japan": {
+          "headline": "Active Cyber Fraud Campaign Target: Japan",
+          "summary": "Phishing threats targeting consumers and online credentials reported across Japan.",
+          "source": "https://thehackernews.com"
+        },
+        "Rest of the World": {
+          "headline": "Active Cyber Fraud Campaign Target: Rest of the World",
+          "summary": "Phishing threats targeting consumers and online credentials reported across Rest of the World.",
+          "source": "https://thehackernews.com"
+        }
+      },
+      "featured_category": "Student Visa & Overseas Job Offer Fraud"
+    },
     {
       "date": "2026-11-28",
       "regions": {
@@ -1330,51 +1376,6 @@
           "headline": "PHP: What is it and why did it spark a global cyber security scramble? - BBC",
           "summary": "PHP: What is it and why did it spark a global cyber security scramble?\u00a0\u00a0BBC",
           "source": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1V0VTbm4wQ3BmN1hGMnNiSFRrU3FMTlNGcEV4Nzl4RVgzRk9NNjZIWXVkaWdFVElIZVRQUGdjbWZ6Wk1CUHM5djJJMGxqZVFlVjJqQ2tjUWRoZTg?oc=5"
-        }
-      }
-    },
-    {
-      "date": "2026-10-30",
-      "regions": {
-        "North America": {
-          "headline": "Global cyberscams bilk Americans out of billions. A fragmented US response means few get money back - ABC News - Breaking News, Latest News and Videos",
-          "summary": "Global cyberscams bilk Americans out of billions. A fragmented US response means few get money back\u00a0\u00a0ABC News - Breaking News, Latest News and Videos",
-          "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR3ZoTVZxX2NvQmNMa3ItSWMtVWhyNU5vUkhWek53em80dkZZLWR2ZGFadWdBeG1BTTNRbTdkUm9BdmlDdkFNdFRwdkRTc0pqYzFEU09RY1VKY2Nzbkc2eVlEREFSSnB6OUZ6N1VDWHlUS25pSHZwV1M4U0ZHSkhOS01fR1Z0RER5OFBhMmNTcmx1LUJ1Wk9jbXRCaGxrcG04ZzhPVWV6VFp2OTTSAbABQVVfeXFMTTEzU1JOejU5bldMYlRFcUx0WjZjcU11Yk1sWXd6WkhFUERNcExxMlJFOTlITFV0TWtGU0lHLWlYRXlIS0FhTk56SE5TTTliMmluNXBJUXhybDZKOWk0ZU15Y0E0RWdaY01DVUQ3bmZhUkxSTGYxN3RQSVJZLWZBdjA0eDBhcDljNUNHeDNsZjhORnQ3akQyNzNQZUMyNjY4aHYzd3YwUmRFZHNqd0lZTGk?oc=5"
-        },
-        "South America": {
-          "headline": "Visa detects scams and fights consumer fraud in Latin America - www.visa.com",
-          "summary": "Visa detects scams and fights consumer fraud in Latin America\u00a0\u00a0www.visa.com",
-          "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON0RyZ05iWDNWNktBNmppNWs5anZkYWRka0F0clJYWU5YNmhGR3F5bmlqR19sWFN1VVpEdUhhRF9EVUVvYmhyZF9JQzFUQ2hLTmQ1SmtaLUxnQXJraHUyOTJkLUFBUXNhblBaVzVITHNyVjJXbjJIdFZ5Q1FlRHp4TVJEeW5mLWpUMDZ2dWtmYmVLVlNsbUsxUlg5aWVZNVU?oc=5"
-        },
-        "Europe": {
-          "headline": "Booking.com under investigation by EU regulators over fake listings and scams | European Union - The Guardian",
-          "summary": "Booking.com under investigation by EU regulators over fake listings and scams | European Union\u00a0\u00a0The Guardian",
-          "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYVF5LVJ5UEZDWkVCT21KTzdrV2ZDNmt0MWdxalNuTTJkV2JjeUROTDgtQ01mWEwzeHBEbXNBTnlYYmVWV01tMmRPODducGFZV0RDeXBlLWlGNXRlTkh2YW5lWkRtTHRRbmh4aERFYld6Zl9xUjJLQTFFNmFaQVNGcWttRmNQYkxCY1BDUk1wekFJQkZOMWVQRnd4aTl4bXZnZVpXak5DVnFqV1BMNzNv?oc=5"
-        },
-        "India": {
-          "headline": "Cyber Crime in India: Statistics, Cases & How to Report (2026 Guide) - DeXpose",
-          "summary": "Cyber Crime in India: Statistics, Cases & How to Report (2026 Guide)\u00a0\u00a0DeXpose",
-          "source": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1tbldUNldVWWRGajZUdGVyc3VteVItNF8xQ0VTRzlMOHl1VTYwVkNUakhFZS1sY2VhdTJjeUtvYzBDZC03OU5nNUtTSnJJd1dBekpPWkNEbw?oc=5"
-        },
-        "Singapore": {
-          "headline": "Police Advisory On Phishing Websites Impersonating SIMBA In Search Engine Results - Singapore Police Force",
-          "summary": "Police Advisory On Phishing Websites Impersonating SIMBA In Search Engine Results\u00a0\u00a0Singapore Police Force",
-          "source": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTlpaTlR1eG1PUzNRaEpSajdSMDFoYks4ZzVBU2QyaHFueDZNMVY4UzlueVpqbGdGc1V6bHRrSzZvUVJJdm5JTkpuLXUtYWZtOFBCTVlXa2VoN0w3Z0R4OHVVd3pWNEU5YnhqS1VOam84Rno3ZjVwQ1NFTWVuMzJVZWpmVl96TzdzYVZaY1A5MHRHWXVGcEhNUjB6dlZSTkJUN010MFFjNlY3LThhRlEwMS1LMjVXNHpBUWpJUzJmWGRSV3NNY2Z0b0RQdmpLOVMtZ21ra0p3?oc=5"
-        },
-        "China": {
-          "headline": "China sentences 3 people to death for running brutal scam centers in Myanmar - CBS News",
-          "summary": "China sentences 3 people to death for running brutal scam centers in Myanmar\u00a0\u00a0CBS News",
-          "source": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9fdnplNGc4SUFRdmhlRklJMWp1eHYzeUtWT2NBNUlWYnZsbHZ5cGZOa0QtX3JoeXhVSHNkNzBvR1YtcjFvb0VqY0prSzQyVmZvT3dBN1M4cC0zNnJYa1lqWnkwV21aM05ZenhNWUtPQ0YxU0pi?oc=5"
-        },
-        "Japan": {
-          "headline": "480,000 phishing emails sent from a PC hidden behind a fridge in a Japanese hotel room \u2014 Chinese couple arrested over fraud operation, scammers remotely leech Wi-Fi to target 2.4 million victims - Tom's Hardware",
-          "summary": "480,000 phishing emails sent from a PC hidden behind a fridge in a Japanese hotel room \u2014 Chinese couple arrested over fraud operation, scammers remotely leech Wi-Fi to target 2.4 million victims\u00a0\u00a0Tom's Hardware",
-          "source": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNZ0J4czdJTWN0YzFCRzQta2JaMURWai10RDFyVkV3QW16QmpGam9yMnR0TnU2blFFWXV5MDRnRVNDaGlHWDI5WU5sMHFoYXM5SDZkbTlnZ1VVWnRQQ3FEN2FCc0FhOWpXSUh3ZTJpUnY2TFJqclVUVHM2ZWJOcmJ2OXJRSHdkY1JYMHltTkozMndBOFdhOG8wRnRvWmt5X2FBU1V6ZUlVUE9MOURjX0tFamVHMUhmT3ZHNE5mcmpqS0dvUVNzVXp0RTM0WjA4LUZqVlh4SERpVmZ5NHhneXhtUkppdUdMUV9hU0tILXJFV2lJenYyTHI5WmlvRFlnYkd4M1NfR19PTTFhalR6STNVenZGb2poc2lwNnhlQzEtdWtDZk90SVdHQVFlOUZXNDFjMmlNUw?oc=5"
-        },
-        "Rest of the World": {
-          "headline": "9 in 10 Americans have encountered a cyber scam as AI fuels fraud, Consumer Reports finds - CBS News",
-          "summary": "9 in 10 Americans have encountered a cyber scam as AI fuels fraud, Consumer Reports finds\u00a0\u00a0CBS News",
-          "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wVVJCbVZuRlJuOGtZUEI4S0wxaXcwcUVVTVFkcE9UX3pMOVBkWlpET2c4dHc1cm02RjFWN0d5U2VqUlhLMld6WEE2d3VucG1xMmFRN05VWXhsSlhsZzRMYVZKVG1UbXlpbzM1R2VOVjVNeTdRQlE?oc=5"
         }
       }
     }
