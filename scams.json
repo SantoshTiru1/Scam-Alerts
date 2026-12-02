@@ -1,6 +1,52 @@
 {
-  "updated_at": "2026-11-30 17:30 UTC",
+  "updated_at": "2026-12-02 00:30 UTC",
   "history": [
+    {
+      "date": "2026-12-02",
+      "regions": {
+        "India": {
+          "headline": "Cybercriminals aim bigger targets - The New Indian Express",
+          "summary": "Cybercriminals aim bigger targets\u00a0\u00a0The New Indian Express",
+          "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWXE4Znd5OElPSktMbEJDTEFDS0p6S0dRbFd1djlXQ2VmSjYtOUpVOGNGX1VHcDdtS19ZTjV4WXVBMlptLXh0MXJpOURaRS1lejF6RkU4NHJBMnRhUWhsdE82dF9SVjRfWFdxRjVfREs2ajVXdERad3gzeUttbHR3d1Njd20yeTJoeTBiOXo4UnpiODFzTTE4Z2NadUPSAaoBQVVfeXFMTk8xSTVLOU1iNmdtQXJUSXBxYjBwU1NVdHJ2QVZmU0hIcTVzX2x3MFgtLUxPRnNPcTVSRzMtV25Ha21idm9aWEFfTGpYcnAzU2FXZTc5cl8tOTBvajNvQUd3VG80LXZPc3EzVVdfa3lrSjUzbDRmZWltVHB3UGszbDZiekczbkc0bnlsb1Yta1B0Q0g4Nkk3eVI5RXRSV2dWZHFMeHpvRXM5WkE?oc=5"
+        },
+        "North America": {
+          "headline": "Epic tech fails now do more economic harm than many natural disasters, analysis finds - CBS News",
+          "summary": "Epic tech fails now do more economic harm than many natural disasters, analysis finds\u00a0\u00a0CBS News",
+          "source": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TWjB6VlRUcGVuUU9pcUstTUNjOGlZb0s2WnduT2hqNVd4QmU2YTR6RXRoOHJ5V3VhWWRjb2REWG5JWjZEY1JGV1JXWnVvUE4zQ2xlRzhNWVVHaTFjUE9BTzlJam0zbnM?oc=5"
+        },
+        "South America": {
+          "headline": "Banco de la Naci\u00f3n Argentina taps ThetaRay for AML systems - The Paypers",
+          "summary": "Banco de la Naci\u00f3n Argentina taps ThetaRay for AML systems\u00a0\u00a0The Paypers",
+          "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNenFrZDFIakJlX0tRdFpyYmVfZDhFSS1pY2xVSUtiLVF5TjFsWWNtdXNhWk4wcXMwcWg2dVMzMGZhWFc0SjdUNnVSMDBFRkEyNGlZLXNaaTFWQmY0N3hVclphX05MLWZjNl96bUhmNGhwcFkxVFBBNDVxVmlvQ0tESy1HcWRfaDV0aVJBendTVEdvVUE3V1h5WG9GOWJjRWhNYy1mRVNFUzNzY2Z2QkxTcjFkOG94R2VD?oc=5"
+        },
+        "Europe": {
+          "headline": "Teenager suspected of leading KillSec ransomware group as law enforcement seizes servers and leak site - Europol",
+          "summary": "Teenager suspected of leading KillSec ransomware group as law enforcement seizes servers and leak site\u00a0\u00a0Europol",
+          "source": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOTnNvT1lkQW9IbUhmSW01TVBOZE5Ca2llTzE0cktpdEczTm1GMGt3eHJ2OUlWY1M1SFN6V2h6NHB5OTZwN08zNWJudzFRRVFFREYxMDRjZlhuMHdlUTdTQ0xabzlSaGNZQnJQcVBRR0lIZ0daMVR5czFieVM0TXZIWDJac01TRERNOGJzM1U0WXVlZkZvWG1TRjNLcndkd0gtUmZhUUZsTFdqcFhPQ05FZE55U0F5aFhzQXpObVZpNjhPWkFvR01mVnAwN0wxaTNvQ0RpaEpDMGRBREJySFdlNEFha2s2TldmbVBz?oc=5"
+        },
+        "Singapore": {
+          "headline": "Police Advisory On Exploitation Of Apple Imessage By Scammers; More Than 30,000 Scam Accounts Disrupted - Singapore Police Force",
+          "summary": "Police Advisory On Exploitation Of Apple Imessage By Scammers; More Than 30,000 Scam Accounts Disrupted\u00a0\u00a0Singapore Police Force",
+          "source": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUU8yUldtd3dyeU5FQWc5TnZtbEdfVkpCaUNqeS05R2FzUlhaMFA5SDVjTENhZHdUVXdDSS1ZZ001Y3RiZnAyXzVhMWRaN3lwMG1zcWRLRzQ5TUlZWFE1cWxxdnlLLThPcjBxXzNHVm9MNWEtU3k5ZllrX2wzYVJfNHlZN01DLVhNaVAtS2NwYmFoVWxYOHRZbTRvYk1lcUt1Z0s2dG5OTVkxenJyWnVtX1JCWUR2ajJ0aEhZ?oc=5"
+        },
+        "China": {
+          "headline": "District of Columbia | Scam Center Strike Force - Department of Justice (.gov)",
+          "summary": "District of Columbia | Scam Center Strike Force\u00a0\u00a0Department of Justice (.gov)",
+          "source": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5aN3hxdzVsUE1jTzJ2V0tNZThiT3Y1UmhQa0lpR1RrLW5fRmdnQ1RKbzNnYmVtLXcybktYcndVYXZmd1BiNkd2YU5sMGFRLU5YQ2JvcF9EQmV4VTZqN0JNLTFNd1dwSGs?oc=5"
+        },
+        "Japan": {
+          "headline": "City of Osaka warns of data breach impacting 1 million as Japan reels from dozens of cyber incidents - The Record from Recorded Future News",
+          "summary": "City of Osaka warns of data breach impacting 1 million as Japan reels from dozens of cyber incidents\u00a0\u00a0The Record from Recorded Future News",
+          "source": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1BOEdSb1lMbENldjJPVXlpbWZINFBuMFVfUDRMZlN1d0dYSUwzMjZiVzh0OGdUZktXSk5oYVVmajR2RGl0akVtQ2lHR05vcTczYXp0UjN3eW1wYnctWUp0SXpRSnpDZ3NsYmwyRjBR?oc=5"
+        },
+        "Rest of the World": {
+          "headline": "EXCLUSIVE: Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge - Reuters",
+          "summary": "EXCLUSIVE: Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge\u00a0\u00a0Reuters",
+          "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTkFJUXpwRDBWSmw1UHFPTTAtMEFPdjhNeUhIT3hvb3MyVTB6YTIzdm81Z1Q4VE10Ui1ZeHlVWkM5dzgxRjJ5ZXRfZVhGVXdLNkhwWDNFOWZfQlFVczNQR3RtT21WSkVWc2tNV3NiV3pqZ1FYZXVFX3did190QmV5MmdYa09jMkpmMkJabXhEbThlQktGMnAxMjhjMnFJMHhOU1oycnhtWFE5amR1dnhIcTZXZw?oc=5"
+        }
+      },
+      "featured_category": "Credit Card Reward Points Phishing"
+    },
     {
       "date": "2026-11-30",
       "regions": {
@@ -1334,51 +1380,6 @@
         }
       },
       "featured_category": "Fake Delivery Address Confirmation Links"
-    },
-    {
-      "date": "2026-11-01",
-      "regions": {
-        "North America": {
-          "headline": "Americans Lost Nearly $18 Billion Last Year to Cyberscams. Is Washington Doing Enough to Help Them Get It Back? - Time Magazine",
-          "summary": "Americans Lost Nearly $18 Billion Last Year to Cyberscams. Is Washington Doing Enough to Help Them Get It Back?\u00a0\u00a0Time Magazine",
-          "source": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTzdKWU8tQzRHU2ZyMVJHaUgwOThqcTh6d19SRTF2dXNkWUkxbGd2Rk1SdmxPTHNvTjVsTFo3TE9VUVJTQUpFb29VaGl4VzNsRGhOQlNRTFp4LTlUMHhHaFVKaWxpVDRFZEcxOVRZbWJhN2piVkx1RDJyVEhEZm1pYS1SUlFFVHZEYktnZ0xZZVRTZXR3a1hxTW9kSnRab0c3MDQteVJ2NzdjX1h4U2pwTHVLMnQwLW05cmtTZHpzUm5tQjdQNk1nQ2loWGFBOFBuNTNSLU9SRFlBaVRtQngw?oc=5"
-        },
-        "South America": {
-          "headline": "State of Ad Fraud 2026: 52% of Schemes Use AI as Cloaking Loses Ground to iOS Exploits and Messenger Phishing - CyberSecurityNews",
-          "summary": "State of Ad Fraud 2026: 52% of Schemes Use AI as Cloaking Loses Ground to iOS Exploits and Messenger Phishing\u00a0\u00a0CyberSecurityNews",
-          "source": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcmV3WV9SdXlhSmNCaDY2YVY5X1haeGJNWGRSRnlVZFVNUnBmRm9TLXRWcEZjREJFTF8wR19MeFF5TkpwYnBtNmNtcVRTdENTeGhPNW8xQVhISlFjTS1GQzJwZW1aUWh3M1IyZXF2SXJaTzQxUTV6Y3QxaFNVX0VZVmtIbEdnS0tqQ2dnSUF0dnNwRDBmOWUxbDFvWTZQd2E2N2dqdXkzRUlOelA1TTY3ZWdWQ2JvT1J1UmxERGhoZW1mX3ZqZjhBa0Jod1N0WUFFb0lmM9IB2gFBVV95cUxQN3AxVjNQdm12VXJtRlNici11MktqcEN0b3RYWHBSdlJUYVNneDN0Z0dxTXQ0MGt1ZDN3OVNqOC1KU0w2WmpyRzB5VEUwcjgxTFFEN2t3U2sxUG1GUjN2UVdkRkcwZzd4akZkZS1DX2RzWHRWNEtxOGhQNEcwMEE0bmhFLVRPbFlkN2tOV0daUFE1SVZGLW9wa3J3eGpxNzlYeVNQVnZ2ZXF1V2huaVVMZWFpeERPZV94VW5ibGJLd0xyR2F1bFlFMWM4LVg5X21UNERubEpxdG9KQQ?oc=5"
-        },
-        "Europe": {
-          "headline": "Booking.com under investigation by EU regulators over fake listings and scams | European Union - The Guardian",
-          "summary": "Booking.com under investigation by EU regulators over fake listings and scams | European Union\u00a0\u00a0The Guardian",
-          "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYVF5LVJ5UEZDWkVCT21KTzdrV2ZDNmt0MWdxalNuTTJkV2JjeUROTDgtQ01mWEwzeHBEbXNBTnlYYmVWV01tMmRPODducGFZV0RDeXBlLWlGNXRlTkh2YW5lWkRtTHRRbmh4aERFYld6Zl9xUjJLQTFFNmFaQVNGcWttRmNQYkxCY1BDUk1wekFJQkZOMWVQRnd4aTl4bXZnZVpXak5DVnFqV1BMNzNv?oc=5"
-        },
-        "India": {
-          "headline": "Cyber Security Awareness Month: Is the government doing enough to stop festive season scams? - ET Edge Insights",
-          "summary": "Cyber Security Awareness Month: Is the government doing enough to stop festive season scams?\u00a0\u00a0ET Edge Insights",
-          "source": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSXh3d2UzdVRtdldwTlVBMU4xLWV6Y1lJQWNjNVZNM202dERZYzRHdVNWTFRnRjRHbXlDN2JKcGUzUzhSdHpsSWZGaXlvZzVUVUJkaWcyYjY5S0ZXVlFjUXJKNEJqOFJ6SHNxaGFUd1M3Ul9sd0tNWVFJTmszVUI0R3JHZk8wVHJ2cU1PRkMybmstMTlqajFSN3N2OWVDQXUzU3YzQm9YMExSb2NnejVBMVpFd2pQZEM2c0x3Q3dlTVFLLVFxb1Q1ZGtCRWRMQ2Jxa2VtTkVqT0Z4OGZ4SkE?oc=5"
-        },
-        "Singapore": {
-          "headline": "Police Advisory On Phishing Websites Impersonating SIMBA In Search Engine Results - Singapore Police Force",
-          "summary": "Police Advisory On Phishing Websites Impersonating SIMBA In Search Engine Results\u00a0\u00a0Singapore Police Force",
-          "source": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTlpaTlR1eG1PUzNRaEpSajdSMDFoYks4ZzVBU2QyaHFueDZNMVY4UzlueVpqbGdGc1V6bHRrSzZvUVJJdm5JTkpuLXUtYWZtOFBCTVlXa2VoN0w3Z0R4OHVVd3pWNEU5YnhqS1VOam84Rno3ZjVwQ1NFTWVuMzJVZWpmVl96TzdzYVZaY1A5MHRHWXVGcEhNUjB6dlZSTkJUN010MFFjNlY3LThhRlEwMS1LMjVXNHpBUWpJUzJmWGRSV3NNY2Z0b0RQdmpLOVMtZ21ra0p3?oc=5"
-        },
-        "China": {
-          "headline": "Scam Center Strike Force Expands Reach to Target Global Crime Syndicates; Charges Scammers Based in Africa and Tied to China - Alaska Native News",
-          "summary": "Scam Center Strike Force Expands Reach to Target Global Crime Syndicates; Charges Scammers Based in Africa and Tied to China\u00a0\u00a0Alaska Native News",
-          "source": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOYmdVb0JZNmZQN3I1UjBleDk1R2lhQ1JQRVFaSkhBYTlkRm4wQ3pueWpZWGJDTFNTNWxMTG5jYnNJVzV2UHh6UEIwU3JSN0E2YU12eDlrS0c5SkN3a3FqN1ZpazlaQjZuV3g5MzBnaUMzVTlEMGxpaFJ1YkJXRlNqRW1idGJ4MV90UWRZVjdRV3R2a1FualVDQ2RJZVNtZnk4elZTQ1BCUThHdlZlQ3lTdm9Qb3lJLWFHZ2ZlVWRvdkJPNWtZbXlfN3BFWWs5MFFtY0lYNHJDMXB1cTlhdFRIRXRBNElsYzhvanczYmxCekk5UGM?oc=5"
-        },
-        "Japan": {
-          "headline": "480,000 phishing emails sent from a PC hidden behind a fridge in a Japanese hotel room \u2014 Chinese couple arrested over fraud operation, scammers remotely leech Wi-Fi to target 2.4 million victims - Tom's Hardware",
-          "summary": "480,000 phishing emails sent from a PC hidden behind a fridge in a Japanese hotel room \u2014 Chinese couple arrested over fraud operation, scammers remotely leech Wi-Fi to target 2.4 million victims\u00a0\u00a0Tom's Hardware",
-          "source": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNZ0J4czdJTWN0YzFCRzQta2JaMURWai10RDFyVkV3QW16QmpGam9yMnR0TnU2blFFWXV5MDRnRVNDaGlHWDI5WU5sMHFoYXM5SDZkbTlnZ1VVWnRQQ3FEN2FCc0FhOWpXSUh3ZTJpUnY2TFJqclVUVHM2ZWJOcmJ2OXJRSHdkY1JYMHltTkozMndBOFdhOG8wRnRvWmt5X2FBU1V6ZUlVUE9MOURjX0tFamVHMUhmT3ZHNE5mcmpqS0dvUVNzVXp0RTM0WjA4LUZqVlh4SERpVmZ5NHhneXhtUkppdUdMUV9hU0tILXJFV2lJenYyTHI5WmlvRFlnYkd4M1NfR19PTTFhalR6STNVenZGb2poc2lwNnhlQzEtdWtDZk90SVdHQVFlOUZXNDFjMmlNUw?oc=5"
-        },
-        "Rest of the World": {
-          "headline": "Behind the Scenes of Crypto\u2019s Biggest Nightmare: a Record-Breaking Cyber Heist - WSJ",
-          "summary": "Behind the Scenes of Crypto\u2019s Biggest Nightmare: a Record-Breaking Cyber Heist\u00a0\u00a0WSJ",
-          "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbmo4WVM3RVhVSFMyTlMxZkl0WDlxRWgwRTBWbG5WT0dMNFFtakFvbWJHT2cxMmF4NXdlTlcwdmRiOWV5eHFoRmx1WHpSTXNSQmlVekdlSFRhajlLOWwyQ3NhRUtqZjUyWVJZY2VXTVFnMzR4dGZCdEloTEJ6M2x4VHlmRW1LdkREQVRMcU1WNG9IZ2k3WFVHTjFuSlN4SHo0a19rcWptQ2x5WnpjVVVwTTFiRjJSWGEyMDZSVUgzNkhDZw?oc=5"
-        }
-      }
     }
   ]
 }
