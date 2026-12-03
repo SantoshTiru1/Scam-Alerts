@@ -1,6 +1,52 @@
 {
-  "updated_at": "2026-12-02 00:30 UTC",
+  "updated_at": "2026-12-03 05:42 UTC",
   "history": [
+    {
+      "date": "2026-12-03",
+      "regions": {
+        "India": {
+          "headline": "Digital Arrest Scams and the Limits of Domestic Enforcement - orfonline.org",
+          "summary": "Digital Arrest Scams and the Limits of Domestic Enforcement\u00a0\u00a0orfonline.org",
+          "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbjFXVGRNWUNYZTBQdFJ5U09FT3JoOC1rcS1BUlJmWFFub1g2bDFzc19FMmhCTlhwaUhhMl84dGU0UGduanV5LW9nV21aQWgtUnM3RzZLaFpYOGNGQzVyZ0xuQThLUGUwZlN2Wi1MVGZTV1Fka25PbW5mYkctUWQ5YlV0aFhvdGVaY1p2NzBnSGJSd3NINlZfX1FnQkVjbU0?oc=5"
+        },
+        "North America": {
+          "headline": "CISA Warns AI-Powered Cyberattacks Are Targeting U.S. Government Agencies and Critical Infrastructure - Homeland Security Today",
+          "summary": "CISA Warns AI-Powered Cyberattacks Are Targeting U.S. Government Agencies and Critical Infrastructure\u00a0\u00a0Homeland Security Today",
+          "source": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPb1FJYU1SdWMyTjQxVXV3S1p2ckJUaW80a3VWam9LY0hZZ194aFlPSHBrdU0ydzY5THpvVkdDR3luRnR4QVpnb1lhMkdoNmtVdmNiUC1OVzZkUkhtaUx3eExiUGRacGo2VllkdDRSRVJVam15cFR4QlhEbGk0bWUzRkdLc040d0lDOTNDZW9maVM5ZUNkamNoNEV3RTZ5RlN6a3FIZEo5a09tT3ZzbTQ5WkNXVHpCX3kzb1BqYnpnTW5vZmMyZTBFcG5OZy1Panp0Wi1PY1p2MEpZLTV0elZlWW84eXJ0ajZMXzVwcDZkRDA?oc=5"
+        },
+        "South America": {
+          "headline": "Fighting AI-powered fraud requires a review of cybersecurity spend - CFO Brew",
+          "summary": "Fighting AI-powered fraud requires a review of cybersecurity spend\u00a0\u00a0CFO Brew",
+          "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWlpZUmxrWjkwSTZZMkU4d0xwcGgxWEhLZ1I3WTNqbzFPTERtR2tDM004aE01Zk55VFdhYlZTaC1hVUZNQlQzYkxjUnRVZkF5ZFdMTlRqQmRmaDZTeEtSenRaWnQ3N1pKN2sxWmVfNEg4VTBzSnNVQTJQX0dxQnY2UHlSYTJvSEU?oc=5"
+        },
+        "Europe": {
+          "headline": "Teenager suspected of leading KillSec ransomware group as law enforcement seizes servers and leak site - Europol",
+          "summary": "Teenager suspected of leading KillSec ransomware group as law enforcement seizes servers and leak site\u00a0\u00a0Europol",
+          "source": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOTnNvT1lkQW9IbUhmSW01TVBOZE5Ca2llTzE0cktpdEczTm1GMGt3eHJ2OUlWY1M1SFN6V2h6NHB5OTZwN08zNWJudzFRRVFFREYxMDRjZlhuMHdlUTdTQ0xabzlSaGNZQnJQcVBRR0lIZ0daMVR5czFieVM0TXZIWDJac01TRERNOGJzM1U0WXVlZkZvWG1TRjNLcndkd0gtUmZhUUZsTFdqcFhPQ05FZE55U0F5aFhzQXpObVZpNjhPWkFvR01mVnAwN0wxaTNvQ0RpaEpDMGRBREJySFdlNEFha2s2TldmbVBz?oc=5"
+        },
+        "Singapore": {
+          "headline": "Police Advisory On Exploitation Of Apple Imessage By Scammers; More Than 30,000 Scam Accounts Disrupted - Singapore Police Force",
+          "summary": "Police Advisory On Exploitation Of Apple Imessage By Scammers; More Than 30,000 Scam Accounts Disrupted\u00a0\u00a0Singapore Police Force",
+          "source": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUU8yUldtd3dyeU5FQWc5TnZtbEdfVkpCaUNqeS05R2FzUlhaMFA5SDVjTENhZHdUVXdDSS1ZZ001Y3RiZnAyXzVhMWRaN3lwMG1zcWRLRzQ5TUlZWFE1cWxxdnlLLThPcjBxXzNHVm9MNWEtU3k5ZllrX2wzYVJfNHlZN01DLVhNaVAtS2NwYmFoVWxYOHRZbTRvYk1lcUt1Z0s2dG5OTVkxenJyWnVtX1JCWUR2ajJ0aEhZ?oc=5"
+        },
+        "China": {
+          "headline": "US presses China over alleged scam bosses despite growing police cooperation - South China Morning Post",
+          "summary": "US presses China over alleged scam bosses despite growing police cooperation\u00a0\u00a0South China Morning Post",
+          "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYWZ2dFMzaGg1SHhQVXBEY1pxVmRpMzZGeDA2Wk9uYXJTOTI4Wk14NFlzSjF1U0tfS1J4dV9WY01uOThHUEdhT0RiWXJqd25MUW5qb2pNWHJmUHJyRFp3Y1ZteXFNcDBjMVZ3SlJSRXZPS252TzRucFNFd3dCbnZvbmlacnBPclUyUzBKTTVnZFk1TUY4V1dzUnJBRWp6d014OTkwR2hoMUtWMEFhcDlpOERxWnhsZkNSa3VVMld30gG-AUFVX3lxTFA3R1ZaTjhtTy1aZjJvVjAzZlF5R0dDWG1TRDh2VEdUbUR1M2w3djQyTWVSQWF5b3ctcUswY3JKV2FTbGc2SFVzek5VYlFJNFVtTlQtQ1QxLUMxWXIyQ2pwNVF2ZE92SHhsVWF1YWdkVWU0SUpXWm8xcjI1ZUFQVk5WYUh6YUNzM2RJaUJKVVBoNkRyeWpLN3hhcGJLQXNWa2FxenlEUGpOLXh5WlUxQlc4TGN6QjhyYWV5UW9hV3c?oc=5"
+        },
+        "Japan": {
+          "headline": "City of Osaka warns of data breach impacting 1 million as Japan reels from dozens of cyber incidents - The Record from Recorded Future News",
+          "summary": "City of Osaka warns of data breach impacting 1 million as Japan reels from dozens of cyber incidents\u00a0\u00a0The Record from Recorded Future News",
+          "source": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1BOEdSb1lMbENldjJPVXlpbWZINFBuMFVfUDRMZlN1d0dYSUwzMjZiVzh0OGdUZktXSk5oYVVmajR2RGl0akVtQ2lHR05vcTczYXp0UjN3eW1wYnctWUp0SXpRSnpDZ3NsYmwyRjBR?oc=5"
+        },
+        "Rest of the World": {
+          "headline": "Accenture, Foxconn confirm breaches after ransomware groups claim attacks - The Record from Recorded Future News",
+          "summary": "Accenture, Foxconn confirm breaches after ransomware groups claim attacks\u00a0\u00a0The Record from Recorded Future News",
+          "source": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRbGJIb0MxNGx6VUtUUGFlR1QyY0VIdlE0ejY1NWFWd3lZU2pNa2lzVXJuUFVKRDV0QWtJV2cwVUp6M1hCc1M0VVBNajRpMDBYbm41NVk4ajMtYWNETmlFX0luZ3U4LUFtX2c?oc=5"
+        }
+      },
+      "featured_category": "Digital Arrest & Fake Police Video Calls"
+    },
     {
       "date": "2026-12-02",
       "regions": {
@@ -1334,52 +1380,6 @@
         }
       },
       "featured_category": "Charity & Disaster Relief Fund Scams"
-    },
-    {
-      "date": "2026-11-02",
-      "regions": {
-        "India": {
-          "headline": "Illegal SIM Box network linked to digital arrest scams busted - The Times of India",
-          "summary": "Illegal SIM Box network linked to digital arrest scams busted\u00a0\u00a0The Times of India",
-          "source": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUk5GT21UWGZveF94TllsNy05OVkwdkx6X1ducldwaVczbTBFVXdPekJlZzhxbFA5Tmhvb0lxbkhzZzFHbXhIaE84ZjNFUl9XRWFnUjFoMTZBVXJZeDMzRU5VeG5FWms0ZlR4RzRUNXFOU2Q1amIySng5ZHowc3RvNzR6VndQUHdVU3dtZ1lldmFDM1FkNW1iSWtOTHNzS0xIN0dndkY3ci10SW9SMG52bUhCRjZUbjFOQWMtUTlBa2Q1Um52RF8xcVZOYzBJYS13b1HSAdcBQVVfeXFMT0I1Nnh4RGRSYk8tWGZwRDBCcHBlN2dIX0RiZk5HZWRpQXNTLXJiLVl6dEw3N3lEazYwOGl0NVUySTlVNFhSLUJyQTJ3WTZzVEZyMmo1VGJmTlNyclFYcXpPNlhmYXRjVWt1RHNQbUtGbFBraHc2enNxd2dpUkVlZ0lRc2tpenkzaV9OX2VTcjBVRzFaR3BoNHNCSHZWUzJIdkpKYlBoSHpuUnZ6QU1JalIxblZpWDNudmwwdFVsSUg0ZVp2cGpwMzl1Y3JrVkU2UjhEaTQ1aGs?oc=5"
-        },
-        "North America": {
-          "headline": "Americans Lost Nearly $18 Billion Last Year to Cyberscams. Is Washington Doing Enough to Help Them Get It Back? - Time Magazine",
-          "summary": "Americans Lost Nearly $18 Billion Last Year to Cyberscams. Is Washington Doing Enough to Help Them Get It Back?\u00a0\u00a0Time Magazine",
-          "source": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTzdKWU8tQzRHU2ZyMVJHaUgwOThqcTh6d19SRTF2dXNkWUkxbGd2Rk1SdmxPTHNvTjVsTFo3TE9VUVJTQUpFb29VaGl4VzNsRGhOQlNRTFp4LTlUMHhHaFVKaWxpVDRFZEcxOVRZbWJhN2piVkx1RDJyVEhEZm1pYS1SUlFFVHZEYktnZ0xZZVRTZXR3a1hxTW9kSnRab0c3MDQteVJ2NzdjX1h4U2pwTHVLMnQwLW05cmtTZHpzUm5tQjdQNk1nQ2loWGFBOFBuNTNSLU9SRFlBaVRtQngw?oc=5"
-        },
-        "South America": {
-          "headline": "How an Average of $6 Can Buy Personal Information: Inside Latin America\u2019s \u201cIdentity-as-a-Service\u201d Markets - Security Boulevard",
-          "summary": "How an Average of $6 Can Buy Personal Information: Inside Latin America\u2019s \u201cIdentity-as-a-Service\u201d Markets\u00a0\u00a0Security Boulevard",
-          "source": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZGV3VWNMLWhTMHoyUnRmejM1NUZkUDl5UmVSTHhPZkxwVmVEV2M1X3ZmaEhfemRkUzB6RTdPT0hNY0xLM1lSMTgtVTlTU3VHOEZXNm01UV8xTUN3dEpzUUQtWlJpbllqQWVkWHg5TjZlOVpJN3BISXVZN01kVnRnU0hjVk5sSmNDRnFDc3d3czR2RUc4QXB2S2VUcjNZbjI2NERiUnh6RF9tVFlzSTJGWkREbUwwWUdWSFQ4NGhqMkVXUXc0Z1VDektpZWE0ZXpORVVMNWJR?oc=5"
-        },
-        "Europe": {
-          "headline": "Booking.com under investigation by EU regulators over fake listings and scams | European Union - The Guardian",
-          "summary": "Booking.com under investigation by EU regulators over fake listings and scams | European Union\u00a0\u00a0The Guardian",
-          "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYVF5LVJ5UEZDWkVCT21KTzdrV2ZDNmt0MWdxalNuTTJkV2JjeUROTDgtQ01mWEwzeHBEbXNBTnlYYmVWV01tMmRPODducGFZV0RDeXBlLWlGNXRlTkh2YW5lWkRtTHRRbmh4aERFYld6Zl9xUjJLQTFFNmFaQVNGcWttRmNQYkxCY1BDUk1wekFJQkZOMWVQRnd4aTl4bXZnZVpXak5DVnFqV1BMNzNv?oc=5"
-        },
-        "Singapore": {
-          "headline": "Police Advisory On Phishing Websites Impersonating SIMBA In Search Engine Results - Singapore Police Force",
-          "summary": "Police Advisory On Phishing Websites Impersonating SIMBA In Search Engine Results\u00a0\u00a0Singapore Police Force",
-          "source": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTlpaTlR1eG1PUzNRaEpSajdSMDFoYks4ZzVBU2QyaHFueDZNMVY4UzlueVpqbGdGc1V6bHRrSzZvUVJJdm5JTkpuLXUtYWZtOFBCTVlXa2VoN0w3Z0R4OHVVd3pWNEU5YnhqS1VOam84Rno3ZjVwQ1NFTWVuMzJVZWpmVl96TzdzYVZaY1A5MHRHWXVGcEhNUjB6dlZSTkJUN010MFFjNlY3LThhRlEwMS1LMjVXNHpBUWpJUzJmWGRSV3NNY2Z0b0RQdmpLOVMtZ21ra0p3?oc=5"
-        },
-        "China": {
-          "headline": "US sanctions Chinese-language Xinbi Guarantee marketplace over cyber scams - South China Morning Post",
-          "summary": "US sanctions Chinese-language Xinbi Guarantee marketplace over cyber scams\u00a0\u00a0South China Morning Post",
-          "source": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRlZDaWRHa0RaWU5OUnF4YThpclN0UnM1eW9kdjBiNXFSbmZnWk16Y1BzekZkSlpja2RVZG9GZWp3VDZWcGh4VXlGOFhiTW9TTDc0NEhMSHBNQTlHX25vVWlIU0VMMktxVzdBNXc5LTJqQ0hVc2V0NE9NU185aUJSQnRGb1VSV1lxdzJ6ZllDOEZjckFGNXY1RWQ4YVRSOHBBc1FoQTdxdEZQdG1HN3hQenNQY08wV1pBd2Uw0gG7AUFVX3lxTE9IeWNmV2wyTEM3SGtzOGRsYl9xdldjb2JnUzlCangyQmt5XzVZb291clhhdEUycTVrdTVyaldsOUZaSlFwa0RteVB6RmdLZDBuT3Z1QnhPWUVWMzhKSVhqcmJDMk42OFlxY3ZDZzltOEJPT2pnS2NZWlNNTWZOSmtFNzhKbllCQVdyeXMwU3lCTEc3Z1lvQ0ZPVVZCNWIwcHNXdk1mQjE0MEJpdHpSSGJmV1VwR0FBWE9hbHM?oc=5"
-        },
-        "Japan": {
-          "headline": "480,000 phishing emails sent from a PC hidden behind a fridge in a Japanese hotel room \u2014 Chinese couple arrested over fraud operation, scammers remotely leech Wi-Fi to target 2.4 million victims - Tom's Hardware",
-          "summary": "480,000 phishing emails sent from a PC hidden behind a fridge in a Japanese hotel room \u2014 Chinese couple arrested over fraud operation, scammers remotely leech Wi-Fi to target 2.4 million victims\u00a0\u00a0Tom's Hardware",
-          "source": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNZ0J4czdJTWN0YzFCRzQta2JaMURWai10RDFyVkV3QW16QmpGam9yMnR0TnU2blFFWXV5MDRnRVNDaGlHWDI5WU5sMHFoYXM5SDZkbTlnZ1VVWnRQQ3FEN2FCc0FhOWpXSUh3ZTJpUnY2TFJqclVUVHM2ZWJOcmJ2OXJRSHdkY1JYMHltTkozMndBOFdhOG8wRnRvWmt5X2FBU1V6ZUlVUE9MOURjX0tFamVHMUhmT3ZHNE5mcmpqS0dvUVNzVXp0RTM0WjA4LUZqVlh4SERpVmZ5NHhneXhtUkppdUdMUV9hU0tILXJFV2lJenYyTHI5WmlvRFlnYkd4M1NfR19PTTFhalR6STNVenZGb2poc2lwNnhlQzEtdWtDZk90SVdHQVFlOUZXNDFjMmlNUw?oc=5"
-        },
-        "Rest of the World": {
-          "headline": "Crypto \u2018scammers on overdrive\u2019 as Binance customers pull billions from accounts after $6.3bn hack \u2013 business live - The Guardian",
-          "summary": "Crypto \u2018scammers on overdrive\u2019 as Binance customers pull billions from accounts after $6.3bn hack \u2013 business live\u00a0\u00a0The Guardian",
-          "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcUd5dGRjWDR6aWpzQmFNZmh4aFVoa3J5bjY4dlV0dFdDamc2STdzdkdjODZ6a0F2VE9uQmR2X25vX1FmcEJubmtac1FXbEhJeXF4azVXWDRDQ1hfTUsyck5ZMmtlM2k2SkFETkpOMERsekRNU1JHb014aWtGSHNTd1F5S1VEQ25JeElJMVBOMnN1VUpHX1ZyWW9DdjFudDN4SHJFbVJvLV9Ubzl5NUs0TXlrQ0J5NTdndno2Sw?oc=5"
-        }
-      },
-      "featured_category": "Fake Delivery Address Confirmation Links"
     }
   ]
 }
