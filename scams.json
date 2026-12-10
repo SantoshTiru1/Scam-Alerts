@@ -1,6 +1,52 @@
 {
-  "updated_at": "2026-12-09 19:29 UTC",
+  "updated_at": "2026-12-10 21:28 UTC",
   "history": [
+    {
+      "date": "2026-12-10",
+      "regions": {
+        "India": {
+          "headline": "Indian Central Bureau of Investigation conducts nationwide crackdown on digital arrest scams, searches 89 locations in 20 states - Digital Watch Observatory",
+          "summary": "Indian Central Bureau of Investigation conducts nationwide crackdown on digital arrest scams, searches 89 locations in 20 states\u00a0\u00a0Digital Watch Observatory",
+          "source": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5vWEU4TmZDejh2VVZIc25yeHEyU1pGR2l1Q0c2OWhZNXVCX0RSN3diT1VjTk5lSkYxNnMwTFJRT3FBM0ZVZEZ1c2VxZHFDLWZjbFBQWGl4ZnBzYTd0U1ZiOHJJc3psYVE?oc=5"
+        },
+        "North America": {
+          "headline": "Foreign adversary hacked two US Cyber Command networks, NBC reports - Reuters",
+          "summary": "Foreign adversary hacked two US Cyber Command networks, NBC reports\u00a0\u00a0Reuters",
+          "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbFIwWjJkNkpMZHE5OThqYWVRXzc4dEpTa09oT0J2MjgxWDc3eTJ6VlpwV1NJemxFNXdkMzV3ZG42a3NMSUNZLW83LXhwQ0FUMlVXTlBibWVjbUF3Z0h1Um9PaldaNlRTRkcwbFlaR2piakl2V1paRExVREtUaGxnNWtPeUdzQjNMVkRsekZ3MlpiMmpOUWstekNJNWMwYXg4SDVZQzZaUEIxNzYx?oc=5"
+        },
+        "South America": {
+          "headline": "Visa detects scams and fights consumer fraud in Latin America - www.visa.com",
+          "summary": "Visa detects scams and fights consumer fraud in Latin America\u00a0\u00a0www.visa.com",
+          "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOGlLcFd3NVpzVHBiLVVveGprRXVyWDdJcms2UmZQUWtxTXFmcHRrTV9XYnVEenpjNmdzOG1NTG5nZm54N3ZBTlZxREkyUUhMcnpmaXJvemJZTm5YN2FHY3NNUEZaaVlOaGd0Y18tczZkMERGTWlVcVdlWHFMMlF4WmhEb3VGbFBsUmFIRnFrZXpVQV96VHZ1cnhMX0tWY1pR?oc=5"
+        },
+        "Europe": {
+          "headline": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack - BBC",
+          "summary": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack\u00a0\u00a0BBC",
+          "source": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hdC0wMFZiLVhLcmE2TndiN2lPSVQwaTlVaGR4ZWFXc2t1eTJ4UFdhREVZWXR3SDJoT2tpbUl6X0VaRXkxcWlZR01NSWh0aDdsMGFsaGtPMmIyNFE?oc=5"
+        },
+        "Singapore": {
+          "headline": "Police Advisory On Exploitation Of Apple Imessage By Scammers; More Than 30,000 Scam Accounts Disrupted - Singapore Police Force",
+          "summary": "Police Advisory On Exploitation Of Apple Imessage By Scammers; More Than 30,000 Scam Accounts Disrupted\u00a0\u00a0Singapore Police Force",
+          "source": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUU8yUldtd3dyeU5FQWc5TnZtbEdfVkpCaUNqeS05R2FzUlhaMFA5SDVjTENhZHdUVXdDSS1ZZ001Y3RiZnAyXzVhMWRaN3lwMG1zcWRLRzQ5TUlZWFE1cWxxdnlLLThPcjBxXzNHVm9MNWEtU3k5ZllrX2wzYVJfNHlZN01DLVhNaVAtS2NwYmFoVWxYOHRZbTRvYk1lcUt1Z0s2dG5OTVkxenJyWnVtX1JCWUR2ajJ0aEhZ?oc=5"
+        },
+        "China": {
+          "headline": "DOJ takes down 13 alleged Chinese-run scam compounds, seizes $52M in cryp\u00adtocur\u00adrency - Spectrum News",
+          "summary": "DOJ takes down 13 alleged Chinese-run scam compounds, seizes $52M in cryp\u00adtocur\u00adrency\u00a0\u00a0Spectrum News",
+          "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOamUwckJGZEdiUU1mZm9fd0dPU1Frb29hcGJxQlpxMGItbUVnTVRQaDVKTFRhc2NfSFNURTJIZVVFMzhUbjVqVkNJbjk3VFdyVXVsbFNQWDBnWUtoSDNua3M1T2xvd3FHOEJFUUM1bm9waGNFblBScDNZX3l1amFFcGVqQm55aWhtYUtR?oc=5"
+        },
+        "Japan": {
+          "headline": "480,000 phishing emails sent from a PC hidden behind a fridge in a Japanese hotel room \u2014 Chinese couple arrested over fraud operation, scammers remotely leech Wi-Fi to target 2.4 million victims - Tom's Hardware",
+          "summary": "480,000 phishing emails sent from a PC hidden behind a fridge in a Japanese hotel room \u2014 Chinese couple arrested over fraud operation, scammers remotely leech Wi-Fi to target 2.4 million victims\u00a0\u00a0Tom's Hardware",
+          "source": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNZ0J4czdJTWN0YzFCRzQta2JaMURWai10RDFyVkV3QW16QmpGam9yMnR0TnU2blFFWXV5MDRnRVNDaGlHWDI5WU5sMHFoYXM5SDZkbTlnZ1VVWnRQQ3FEN2FCc0FhOWpXSUh3ZTJpUnY2TFJqclVUVHM2ZWJOcmJ2OXJRSHdkY1JYMHltTkozMndBOFdhOG8wRnRvWmt5X2FBU1V6ZUlVUE9MOURjX0tFamVHMUhmT3ZHNE5mcmpqS0dvUVNzVXp0RTM0WjA4LUZqVlh4SERpVmZ5NHhneXhtUkppdUdMUV9hU0tILXJFV2lJenYyTHI5WmlvRFlnYkd4M1NfR19PTTFhalR6STNVenZGb2poc2lwNnhlQzEtdWtDZk90SVdHQVFlOUZXNDFjMmlNUw?oc=5"
+        },
+        "Rest of the World": {
+          "headline": "The AI 'hackpocalypse' is coming for you - here's how to get ready - BBC",
+          "summary": "The AI 'hackpocalypse' is coming for you - here's how to get ready\u00a0\u00a0BBC",
+          "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTmpfZjRLcWF5RHItTVhTWmtqTHFpeGhtbkFpRGt3bTFwbk5RTnl1VHBWTjJPeHVvdkpNY3A1WlQ4QUZ4RkUxUENIczJ0LTI4YWRCTnE0TXNXbDNRRkdVUlNVaVV4Q3BndXJxcXRrVDBjYUwxSzRSWVl6TGpiMUtlSFpIUkVnblczS09qX1ZZVk5zdEtWZzJoWTFOZ0xvdw?oc=5"
+        }
+      },
+      "featured_category": "Government Subsidy & Free Recharge Links"
+    },
     {
       "date": "2026-12-09",
       "regions": {
@@ -1334,52 +1380,6 @@
         }
       },
       "featured_category": "QR Code Scanning Payment Reversal Trap"
-    },
-    {
-      "date": "2026-11-09",
-      "regions": {
-        "India": {
-          "headline": "Digital arrest: A cyberfraud wrapped in a psychological trap; why intelligence falls prey to basic instincts - The Times of India",
-          "summary": "Digital arrest: A cyberfraud wrapped in a psychological trap; why intelligence falls prey to basic instincts\u00a0\u00a0The Times of India",
-          "source": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPbmdTSmtyVnYxalJNbEtWeVZSbG1PbTllR3U1X05KUjNFRVRfVTJoR2hLVmtnSjNVcG9OZktXR1ZDNVRrR05IMFFoYTNVRTA3T09neUwxRWhuaFVscHRrM3pOQmwzanViRmRtZk5TUUwtVlhOUzJCQWN6TWNqeUYxV3AzY0NxSnJGSDQ5OGtQNUxsNXJFWjIxRU1xVDAyRDZrNmIxZW5SRTZfbEhNTVB3R3hKNzdCczg4azNYNHhpdTFNWDh0ek9Jb0JNNFlNWTBfaHdxSmdBTEJLZHdCekxnOUdPS3RTY0dRNngxNUUxVWE1YnpfUmEtaTVLRHljNUdQWmt5Sg?oc=5"
-        },
-        "North America": {
-          "headline": "District of Columbia | Scam Center Strike Force - Department of Justice (.gov)",
-          "summary": "District of Columbia | Scam Center Strike Force\u00a0\u00a0Department of Justice (.gov)",
-          "source": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5aN3hxdzVsUE1jTzJ2V0tNZThiT3Y1UmhQa0lpR1RrLW5fRmdnQ1RKbzNnYmVtLXcybktYcndVYXZmd1BiNkd2YU5sMGFRLU5YQ2JvcF9EQmV4VTZqN0JNLTFNd1dwSGs?oc=5"
-        },
-        "South America": {
-          "headline": "Scammers are waiting to swindle new internet users. How do we protect them? - BBC",
-          "summary": "Scammers are waiting to swindle new internet users. How do we protect them?\u00a0\u00a0BBC",
-          "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMWNmcWdOd1FHR2EwVzBkbEpsY1Y3Vk9QYTBnYlljd0JTX3ZTZ2xXaDVWUVVaakV0U0xIcG4tRGhWZjB0VVhfWWF2MlEyS0lERzE5VkNKS0xIaVVSM2pDUHpuUURYWTJTUnd4eFoxdmhIOWpuaEQ4QUt0OWJibnUwbmE2Vi1WalZpLUNZa2lrbHA3V19YNC0zZ3VGczZCamE3Ujg2UUc1UUN3VmlPRDBtRnpJZEFfMXpX?oc=5"
-        },
-        "Europe": {
-          "headline": "Global cyber strike disrupts SocGholish, Amadey, and StealC malware networks - Europol",
-          "summary": "Global cyber strike disrupts SocGholish, Amadey, and StealC malware networks\u00a0\u00a0Europol",
-          "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMS1Xa0w1a1JNQjlwaDFjcWQ2SUtxbEpsWllJZGw3dnhfOThHa1NKdWVjSEJ4TVBrcFdSZ1JudG4wQkVlQ1VUd19Lb0FwME9waDFfNUlJQzlQWl9mSlBBMFM2SlFlMnJVSGg5dFJVeG9yWU5XRGZNRWViQ0tMZmc2Ui02UDZ2MjR5VER3Y3JIenJ4UGx2aVVFdmttMmk1azZnVWViTGtzcEpYWmhGMWtrWW8xWVU5Y3luZVNGU1o4UktiMW9yVnllYnJn?oc=5"
-        },
-        "Singapore": {
-          "headline": "Know Who\u2019s Calling: SPF Launches Single Caller ID to Combat Scams - Singapore Police Force",
-          "summary": "Know Who\u2019s Calling: SPF Launches Single Caller ID to Combat Scams\u00a0\u00a0Singapore Police Force",
-          "source": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUlpfaVgwdV85QkdYMDR6OUpwOS1zYjFtNkRxNmVPOTdNcGlfVXI4d0lNdll5ZU1HbWFITVg4VHlqQ29mOURFSlJPUmN2MHQ5eVdzd1Q4UmZFVXpNcmMxLTJJbF9idm84NDFFRnAxRGlhLThSblZnVHB5WXdSUkpHM3QzOF9DN1RpdjhWV0xZNFFuLTJvRkpOd1N0U29LMzA0RnJrWWhVRTQ3WVE2bXNlQ0FoN01nWFh3T3c4?oc=5"
-        },
-        "China": {
-          "headline": "DOJ takes down 13 alleged Chinese-run scam compounds, seizes $52M in cryp\u00adtocur\u00adrency - Spectrum News",
-          "summary": "DOJ takes down 13 alleged Chinese-run scam compounds, seizes $52M in cryp\u00adtocur\u00adrency\u00a0\u00a0Spectrum News",
-          "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOamUwckJGZEdiUU1mZm9fd0dPU1Frb29hcGJxQlpxMGItbUVnTVRQaDVKTFRhc2NfSFNURTJIZVVFMzhUbjVqVkNJbjk3VFdyVXVsbFNQWDBnWUtoSDNua3M1T2xvd3FHOEJFUUM1bm9waGNFblBScDNZX3l1amFFcGVqQm55aWhtYUtR?oc=5"
-        },
-        "Japan": {
-          "headline": "480,000 phishing emails sent from a PC hidden behind a fridge in a Japanese hotel room \u2014 Chinese couple arrested over fraud operation, scammers remotely leech Wi-Fi to target 2.4 million victims - Tom's Hardware",
-          "summary": "480,000 phishing emails sent from a PC hidden behind a fridge in a Japanese hotel room \u2014 Chinese couple arrested over fraud operation, scammers remotely leech Wi-Fi to target 2.4 million victims\u00a0\u00a0Tom's Hardware",
-          "source": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNZ0J4czdJTWN0YzFCRzQta2JaMURWai10RDFyVkV3QW16QmpGam9yMnR0TnU2blFFWXV5MDRnRVNDaGlHWDI5WU5sMHFoYXM5SDZkbTlnZ1VVWnRQQ3FEN2FCc0FhOWpXSUh3ZTJpUnY2TFJqclVUVHM2ZWJOcmJ2OXJRSHdkY1JYMHltTkozMndBOFdhOG8wRnRvWmt5X2FBU1V6ZUlVUE9MOURjX0tFamVHMUhmT3ZHNE5mcmpqS0dvUVNzVXp0RTM0WjA4LUZqVlh4SERpVmZ5NHhneXhtUkppdUdMUV9hU0tILXJFV2lJenYyTHI5WmlvRFlnYkd4M1NfR19PTTFhalR6STNVenZGb2poc2lwNnhlQzEtdWtDZk90SVdHQVFlOUZXNDFjMmlNUw?oc=5"
-        },
-        "Rest of the World": {
-          "headline": "9 in 10 Americans have encountered a cyber scam as AI fuels fraud, Consumer Reports finds - CBS News",
-          "summary": "9 in 10 Americans have encountered a cyber scam as AI fuels fraud, Consumer Reports finds\u00a0\u00a0CBS News",
-          "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wVVJCbVZuRlJuOGtZUEI4S0wxaXcwcUVVTVFkcE9UX3pMOVBkWlpET2c4dHc1cm02RjFWN0d5U2VqUlhLMld6WEE2d3VucG1xMmFRN05VWXhsSlhsZzRMYVZKVG1UbXlpbzM1R2VOVjVNeTdRQlE?oc=5"
-        }
-      },
-      "featured_category": "Work From Home YouTube Like Scams"
     }
   ]
 }
