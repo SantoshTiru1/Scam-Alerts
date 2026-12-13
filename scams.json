@@ -1,6 +1,52 @@
 {
-  "updated_at": "2026-12-12 21:06 UTC",
+  "updated_at": "2026-12-13 20:27 UTC",
   "history": [
+    {
+      "date": "2026-12-13",
+      "regions": {
+        "India": {
+          "headline": "Indian Central Bureau of Investigation conducts nationwide crackdown on digital arrest scams, searches 89 locations in 20 states - Digital Watch Observatory",
+          "summary": "Indian Central Bureau of Investigation conducts nationwide crackdown on digital arrest scams, searches 89 locations in 20 states\u00a0\u00a0Digital Watch Observatory",
+          "source": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5vWEU4TmZDejh2VVZIc25yeHEyU1pGR2l1Q0c2OWhZNXVCX0RSN3diT1VjTk5lSkYxNnMwTFJRT3FBM0ZVZEZ1c2VxZHFDLWZjbFBQWGl4ZnBzYTd0U1ZiOHJJc3psYVE?oc=5"
+        },
+        "North America": {
+          "headline": "Customers locked out of their retirement accounts for more than a week after cyber incident at major 401(k) provider - East Idaho News",
+          "summary": "Customers locked out of their retirement accounts for more than a week after cyber incident at major 401(k) provider\u00a0\u00a0East Idaho News",
+          "source": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQM0NlM1JaQU9PZnNOQWZRTDJVOGl0UWplZmpxRTJZQkhzX292b09xVDlpWW10UVVBNmktcGt6TXdkOGxYV2xvdU9RSVpoRHA3aUprOU1Camkwb05YZC1fSVA4cDRraFhUZXBBX0xKdk1oUzVFcEk4d0g2bW1xNmZ6RFlVZ29Ed0hjRWk0OUQ5elFtVmUzbW11RHZoUTZ1YUgwbDBrMTNQRWVBVFZGMmxmcGh3Q0EyNWViaDRaeWdCMlpkaU9UOFlNZFlxN0F4ZzJfejdCdV9hVDY0VTVOOGlUQmZSZ0xYSkRC?oc=5"
+        },
+        "South America": {
+          "headline": "Building a Safer Mobile Future for Latin America - GSMA",
+          "summary": "Building a Safer Mobile Future for Latin America\u00a0\u00a0GSMA",
+          "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcG10SjFyT21qUUhMUE04NElSTFZJTHduRW5NMUVzWFNjTUM3UnQ2ZFNvaDBmWUlDOC1DYlU2WFdVeTJYallSb2ZrQklHTG8tUWl4MHNhSXIydDNJT2NpeGpnakEtaDh2STEzV1oyZ3F4WE1PZGFnRjd2bHphSnhrc2dqVUhCbWhPRUxtMEE4ajVoMEZ6c2s1cEt5ZFU3U3I0N1pnX21HOEJtQ0trV3lIdXNOOGlRbzV6SE5vdE1Qa0xjN3A4OXc?oc=5"
+        },
+        "Europe": {
+          "headline": "UK\u2019s nuclear agency forced to suspend operations after cybersecurity breach | Cybercrime - The Guardian",
+          "summary": "UK\u2019s nuclear agency forced to suspend operations after cybersecurity breach | Cybercrime\u00a0\u00a0The Guardian",
+          "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUUZVZ2otc0FwY1BMdWR2akxKTnYtdW9uLUtnLWJOc2RMQy1TZWdFbjFYaHVNZFl5Z29QaDh1TGFGa3d2bU1HX0l4QnpyY3ZlbkxEeW5zNE1HbUozREpjc3ZvOXBCZ1Z4TjhTS1JIZW92UDVKVGZOWk1EbDN4dklUc2dSOTgyV1hpSWdRdEVtVldsS04taEx3ZlhSYlg5SHM?oc=5"
+        },
+        "Singapore": {
+          "headline": "Police Advisory On Exploitation Of Apple Imessage By Scammers; More Than 30,000 Scam Accounts Disrupted - Singapore Police Force",
+          "summary": "Police Advisory On Exploitation Of Apple Imessage By Scammers; More Than 30,000 Scam Accounts Disrupted\u00a0\u00a0Singapore Police Force",
+          "source": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUU8yUldtd3dyeU5FQWc5TnZtbEdfVkpCaUNqeS05R2FzUlhaMFA5SDVjTENhZHdUVXdDSS1ZZ001Y3RiZnAyXzVhMWRaN3lwMG1zcWRLRzQ5TUlZWFE1cWxxdnlLLThPcjBxXzNHVm9MNWEtU3k5ZllrX2wzYVJfNHlZN01DLVhNaVAtS2NwYmFoVWxYOHRZbTRvYk1lcUt1Z0s2dG5OTVkxenJyWnVtX1JCWUR2ajJ0aEhZ?oc=5"
+        },
+        "China": {
+          "headline": "US sanctions Chinese-language Xinbi Guarantee marketplace over cyber scams - South China Morning Post",
+          "summary": "US sanctions Chinese-language Xinbi Guarantee marketplace over cyber scams\u00a0\u00a0South China Morning Post",
+          "source": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRlZDaWRHa0RaWU5OUnF4YThpclN0UnM1eW9kdjBiNXFSbmZnWk16Y1BzekZkSlpja2RVZG9GZWp3VDZWcGh4VXlGOFhiTW9TTDc0NEhMSHBNQTlHX25vVWlIU0VMMktxVzdBNXc5LTJqQ0hVc2V0NE9NU185aUJSQnRGb1VSV1lxdzJ6ZllDOEZjckFGNXY1RWQ4YVRSOHBBc1FoQTdxdEZQdG1HN3hQenNQY08wV1pBd2Uw0gG7AUFVX3lxTE9IeWNmV2wyTEM3SGtzOGRsYl9xdldjb2JnUzlCangyQmt5XzVZb291clhhdEUycTVrdTVyaldsOUZaSlFwa0RteVB6RmdLZDBuT3Z1QnhPWUVWMzhKSVhqcmJDMk42OFlxY3ZDZzltOEJPT2pnS2NZWlNNTWZOSmtFNzhKbllCQVdyeXMwU3lCTEc3Z1lvQ0ZPVVZCNWIwcHNXdk1mQjE0MEJpdHpSSGJmV1VwR0FBWE9hbHM?oc=5"
+        },
+        "Japan": {
+          "headline": "480,000 phishing emails sent from a PC hidden behind a fridge in a Japanese hotel room \u2014 Chinese couple arrested over fraud operation, scammers remotely leech Wi-Fi to target 2.4 million victims - Tom's Hardware",
+          "summary": "480,000 phishing emails sent from a PC hidden behind a fridge in a Japanese hotel room \u2014 Chinese couple arrested over fraud operation, scammers remotely leech Wi-Fi to target 2.4 million victims\u00a0\u00a0Tom's Hardware",
+          "source": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNZ0J4czdJTWN0YzFCRzQta2JaMURWai10RDFyVkV3QW16QmpGam9yMnR0TnU2blFFWXV5MDRnRVNDaGlHWDI5WU5sMHFoYXM5SDZkbTlnZ1VVWnRQQ3FEN2FCc0FhOWpXSUh3ZTJpUnY2TFJqclVUVHM2ZWJOcmJ2OXJRSHdkY1JYMHltTkozMndBOFdhOG8wRnRvWmt5X2FBU1V6ZUlVUE9MOURjX0tFamVHMUhmT3ZHNE5mcmpqS0dvUVNzVXp0RTM0WjA4LUZqVlh4SERpVmZ5NHhneXhtUkppdUdMUV9hU0tILXJFV2lJenYyTHI5WmlvRFlnYkd4M1NfR19PTTFhalR6STNVenZGb2poc2lwNnhlQzEtdWtDZk90SVdHQVFlOUZXNDFjMmlNUw?oc=5"
+        },
+        "Rest of the World": {
+          "headline": "Cyberattacks are ravaging the world. And AI is just getting started - CNN",
+          "summary": "Cyberattacks are ravaging the world. And AI is just getting started\u00a0\u00a0CNN",
+          "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKQWNkOWI3MXVOSVVTN0lmYnQ2eV9tTHAwRU1pRHJLcjlEYVNsWk55dkN4SDBWX3psRUZpVzVaaXRiOVVqMzBTZU5FS2hqM1RjT1J0OEExd1psOE1KRmdhOHA3dzdPSTEyNTc5Nk9QUVp3ZF82Z2c?oc=5"
+        }
+      },
+      "featured_category": "Aadhaar Enabled Payment System (AePS) Fraud"
+    },
     {
       "date": "2026-12-12",
       "regions": {
@@ -1334,52 +1380,6 @@
         }
       },
       "featured_category": "Sextortion & WhatsApp Video Blackmail"
-    },
-    {
-      "date": "2026-11-12",
-      "regions": {
-        "India": {
-          "headline": "Supreme Court asks WhatsApp to submit action plan to tackle digital arrest scams - The Federal",
-          "summary": "Supreme Court asks WhatsApp to submit action plan to tackle digital arrest scams\u00a0\u00a0The Federal",
-          "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOd1RuQUhmU05ybGJIeEFRNjBSMVJKczVmaHlENWlKNlZHSmNibzQtRUhzRlVqVGxOWnpHZEJiQ0Nfd1dfU3RJcmdDb2RJUXVSZEFIT29vdmdiNjNHNlZERVIybGN6SmcydmhLLV9HeEFvVndPRmw5R2FLM1RRNnBERFUzMlkwRHZzSDBNcERGa01uUl9VY2U3eE5TOE1Ja2NhR29TR3dsNGRQR1puRzNEczkteEljd1FKdnVpSVQ0UXJCZw?oc=5"
-        },
-        "North America": {
-          "headline": "Scammers Stole His Image To Lure the Lovesick. Then the Lovesick Came Looking for Him. - PBS",
-          "summary": "Scammers Stole His Image To Lure the Lovesick. Then the Lovesick Came Looking for Him.\u00a0\u00a0PBS",
-          "source": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wSVJ0YmsxbFBib2xyc0tpM1kwb1NmeUxXVkdmVHpLYm1qVklBakMtRWRQMG1iZXRUbzAyTml5a1Vac3V6cjNDX3V0eGg1SlBCWG01YVM0cTROam9uZXpLbHZBekRqWkxuYlJMZ213TTVyX0c5dDJN?oc=5"
-        },
-        "South America": {
-          "headline": "The Accountability Gap \u2013 Tackling Cyber Fraud Across Legal Frameworks - Stimson Center",
-          "summary": "The Accountability Gap \u2013 Tackling Cyber Fraud Across Legal Frameworks\u00a0\u00a0Stimson Center",
-          "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaEg2SWdIbkpUNERRd0NiQ3VYckdtTVk3REs5ZV9UVEFEZmlseGszODRQYkphQ2ZSSEpXaUp3eHE3SFNhek1xR3RxV1VicU8tTzVOSFh5SWM5OW42UjVwVGdvMGdjSUJ0dGVVZFRvTjdVV2VROGtHMEQ1dWJYYl84NEIwczlzYTZXNWpfZEd0bDRvRmppaDNUYjBtNFgxQQ?oc=5"
-        },
-        "Europe": {
-          "headline": "Schools in Italy, Scotland and Northern Ireland hit by threats in suspected bomb hoax - BBC",
-          "summary": "Schools in Italy, Scotland and Northern Ireland hit by threats in suspected bomb hoax\u00a0\u00a0BBC",
-          "source": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pLUI5ZWpwSjlVMU9XNjF5RmRfd3JoLTh2WDlDLUwzR3dIZWg2UFEwdkNiTzFZS2NoeU11UTZPeXV4WlVXMnp6Z2pGaGNVZUFxLXVrYVYtb2JxZGs?oc=5"
-        },
-        "Singapore": {
-          "headline": "Inside Singapore\u2019s Scam War: PM Lawrence Wong Visits the SPF\u2019s Cyber Command - Singapore Police Force",
-          "summary": "Inside Singapore\u2019s Scam War: PM Lawrence Wong Visits the SPF\u2019s Cyber Command\u00a0\u00a0Singapore Police Force",
-          "source": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaFdQWVEtdnZBUnFJZXZYekNSYlBOeWtaTzhPVUo2ZlRnOEJjdllYczRZVS1PN0Q4VWtlSFhZc21zQk1OemR5R2pCSC1hOHBrNzFRTEtCQVBmYkFER2Znc2U0WWUza0liT2pnTWZMZXFYU1g2M2pqUXhrdnFnTlVYRVprMUh3UDlzLXFFMXJBOWNSQm5NLVU2UmpjSHM5cGhtVGdVMGMzal8tbVU2QUYyWVV3MUFYM0ZfZUNKZGh2U1FHSHJRX2V1bg?oc=5"
-        },
-        "China": {
-          "headline": "DOJ takes down 13 alleged Chinese-run scam compounds, seizes $52M in cryp\u00adtocur\u00adrency - Spectrum News",
-          "summary": "DOJ takes down 13 alleged Chinese-run scam compounds, seizes $52M in cryp\u00adtocur\u00adrency\u00a0\u00a0Spectrum News",
-          "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOamUwckJGZEdiUU1mZm9fd0dPU1Frb29hcGJxQlpxMGItbUVnTVRQaDVKTFRhc2NfSFNURTJIZVVFMzhUbjVqVkNJbjk3VFdyVXVsbFNQWDBnWUtoSDNua3M1T2xvd3FHOEJFUUM1bm9waGNFblBScDNZX3l1amFFcGVqQm55aWhtYUtR?oc=5"
-        },
-        "Japan": {
-          "headline": "480,000 phishing emails sent from a PC hidden behind a fridge in a Japanese hotel room \u2014 Chinese couple arrested over fraud operation, scammers remotely leech Wi-Fi to target 2.4 million victims - Tom's Hardware",
-          "summary": "480,000 phishing emails sent from a PC hidden behind a fridge in a Japanese hotel room \u2014 Chinese couple arrested over fraud operation, scammers remotely leech Wi-Fi to target 2.4 million victims\u00a0\u00a0Tom's Hardware",
-          "source": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNZ0J4czdJTWN0YzFCRzQta2JaMURWai10RDFyVkV3QW16QmpGam9yMnR0TnU2blFFWXV5MDRnRVNDaGlHWDI5WU5sMHFoYXM5SDZkbTlnZ1VVWnRQQ3FEN2FCc0FhOWpXSUh3ZTJpUnY2TFJqclVUVHM2ZWJOcmJ2OXJRSHdkY1JYMHltTkozMndBOFdhOG8wRnRvWmt5X2FBU1V6ZUlVUE9MOURjX0tFamVHMUhmT3ZHNE5mcmpqS0dvUVNzVXp0RTM0WjA4LUZqVlh4SERpVmZ5NHhneXhtUkppdUdMUV9hU0tILXJFV2lJenYyTHI5WmlvRFlnYkd4M1NfR19PTTFhalR6STNVenZGb2poc2lwNnhlQzEtdWtDZk90SVdHQVFlOUZXNDFjMmlNUw?oc=5"
-        },
-        "Rest of the World": {
-          "headline": "INTERPOL report finds AI linked to more than half of cybercrime in Africa - Interpol",
-          "summary": "INTERPOL report finds AI linked to more than half of cybercrime in Africa\u00a0\u00a0Interpol",
-          "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNVpob1dlS0xiRmVRaEs0WU5UTG1qMGpjczN6bWM0bkprZWM0Um5feXJRcTBqLVVoeHNuVFQ2eHNqN1dEVUlRa2VQa0tQRVBrZTdhTGQ5eldhQXFrQjhTOGM3UmlQRWozdVVCN21QeDVUTmxnUjJ2ZzVzOXJYRmsxVFFXYjVkLVVDS2JTSDdGWU5PVk9tREx1UXRpc1k2eE1uZ05GM1hhdHNVbnBEbkFaM1NhMVJFWVRZUndoeXNWRkE4dw?oc=5"
-        }
-      },
-      "featured_category": "Digital Arrest & Fake Police Video Calls"
     }
   ]
 }
