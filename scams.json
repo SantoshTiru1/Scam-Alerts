@@ -1,6 +1,52 @@
 {
-  "updated_at": "2026-12-19 11:06 UTC",
+  "updated_at": "2026-12-20 11:15 UTC",
   "history": [
+    {
+      "date": "2026-12-20",
+      "regions": {
+        "India": {
+          "headline": "Mule Accounts and Digital Arrest Scams: How Better Onboarding Checks Can Cut Fraud at the Source - Indiablooms",
+          "summary": "Mule Accounts and Digital Arrest Scams: How Better Onboarding Checks Can Cut Fraud at the Source\u00a0\u00a0Indiablooms",
+          "source": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNVRTRG5zRm9mV09USVlZWlJsOTVnMGUyNF85MTZGSjktaXBqOHpSZkQyTTUxYV81VUQxSjZwMENhMlg0QmtXV3ByS2Y3Z1pxdzBsWll0TWRmTGIydlBnSDFzMDM2VHk0cG1IU3ZKS0pBTGdHWENFMVVVblBmbzdaUWxnc1VEZXRqWHlzM2VrSU15SHlrWUhUaEFWWFplQVFiWmV1SllSVkRpaFlka3EtTHdienhZbm1yR2VNUHlqV19ac3dHY0hUVTR3NTJHRDB4dGJ1NXVn?oc=5"
+        },
+        "North America": {
+          "headline": "Even central bankers are urging people to hold cash as the financial sector faces more cyberattacks - Fortune",
+          "summary": "Even central bankers are urging people to hold cash as the financial sector faces more cyberattacks\u00a0\u00a0Fortune",
+          "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSWhMNk10YkR5VW5LSXpfLXNlelZUREdNalk4aFhVNkFfMk5iUXdBaVF2S2t2SUZWMnc0UEYxMFFjUEgtWUZCSFprU2xyamtSaUxqdVA0REJhSVpzclVtb3B1TnljUzJjc29XRXpkTzMxX2RuZ0NlQzVrWEctSDFvT2VuZVdjT0t3TTdwNEdhbm5tZVJaaTZiYkE0NXJrTWhpY0ZtajV3?oc=5"
+        },
+        "South America": {
+          "headline": "Visa detects scams and fights consumer fraud in Latin America - www.visa.com",
+          "summary": "Visa detects scams and fights consumer fraud in Latin America\u00a0\u00a0www.visa.com",
+          "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON0RyZ05iWDNWNktBNmppNWs5anZkYWRka0F0clJYWU5YNmhGR3F5bmlqR19sWFN1VVpEdUhhRF9EVUVvYmhyZF9JQzFUQ2hLTmQ1SmtaLUxnQXJraHUyOTJkLUFBUXNhblBaVzVITHNyVjJXbjJIdFZ5Q1FlRHp4TVJEeW5mLWpUMDZ2dWtmYmVLVlNsbUsxUlg5aWVZNVU?oc=5"
+        },
+        "Europe": {
+          "headline": "Booking.com under investigation by EU regulators over fake listings and scams | European Union - The Guardian",
+          "summary": "Booking.com under investigation by EU regulators over fake listings and scams | European Union\u00a0\u00a0The Guardian",
+          "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYVF5LVJ5UEZDWkVCT21KTzdrV2ZDNmt0MWdxalNuTTJkV2JjeUROTDgtQ01mWEwzeHBEbXNBTnlYYmVWV01tMmRPODducGFZV0RDeXBlLWlGNXRlTkh2YW5lWkRtTHRRbmh4aERFYld6Zl9xUjJLQTFFNmFaQVNGcWttRmNQYkxCY1BDUk1wekFJQkZOMWVQRnd4aTl4bXZnZVpXak5DVnFqV1BMNzNv?oc=5"
+        },
+        "Singapore": {
+          "headline": "Police Advisory On Exploitation Of Apple Imessage By Scammers; More Than 30,000 Scam Accounts Disrupted - Singapore Police Force",
+          "summary": "Police Advisory On Exploitation Of Apple Imessage By Scammers; More Than 30,000 Scam Accounts Disrupted\u00a0\u00a0Singapore Police Force",
+          "source": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUU8yUldtd3dyeU5FQWc5TnZtbEdfVkpCaUNqeS05R2FzUlhaMFA5SDVjTENhZHdUVXdDSS1ZZ001Y3RiZnAyXzVhMWRaN3lwMG1zcWRLRzQ5TUlZWFE1cWxxdnlLLThPcjBxXzNHVm9MNWEtU3k5ZllrX2wzYVJfNHlZN01DLVhNaVAtS2NwYmFoVWxYOHRZbTRvYk1lcUt1Z0s2dG5OTVkxenJyWnVtX1JCWUR2ajJ0aEhZ?oc=5"
+        },
+        "China": {
+          "headline": "Active Cyber Fraud Campaign Target: China",
+          "summary": "Phishing threats targeting consumers and online credentials reported across China.",
+          "source": "https://thehackernews.com"
+        },
+        "Japan": {
+          "headline": "480,000 phishing emails sent from a PC hidden behind a fridge in a Japanese hotel room \u2014 Chinese couple arrested over fraud operation, scammers remotely leech Wi-Fi to target 2.4 million victims - Tom's Hardware",
+          "summary": "480,000 phishing emails sent from a PC hidden behind a fridge in a Japanese hotel room \u2014 Chinese couple arrested over fraud operation, scammers remotely leech Wi-Fi to target 2.4 million victims\u00a0\u00a0Tom's Hardware",
+          "source": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNZ0J4czdJTWN0YzFCRzQta2JaMURWai10RDFyVkV3QW16QmpGam9yMnR0TnU2blFFWXV5MDRnRVNDaGlHWDI5WU5sMHFoYXM5SDZkbTlnZ1VVWnRQQ3FEN2FCc0FhOWpXSUh3ZTJpUnY2TFJqclVUVHM2ZWJOcmJ2OXJRSHdkY1JYMHltTkozMndBOFdhOG8wRnRvWmt5X2FBU1V6ZUlVUE9MOURjX0tFamVHMUhmT3ZHNE5mcmpqS0dvUVNzVXp0RTM0WjA4LUZqVlh4SERpVmZ5NHhneXhtUkppdUdMUV9hU0tILXJFV2lJenYyTHI5WmlvRFlnYkd4M1NfR19PTTFhalR6STNVenZGb2poc2lwNnhlQzEtdWtDZk90SVdHQVFlOUZXNDFjMmlNUw?oc=5"
+        },
+        "Rest of the World": {
+          "headline": "Cyberattacks Are Suddenly Everywhere\u2014and CEOs Are Freaking Out - WSJ",
+          "summary": "Cyberattacks Are Suddenly Everywhere\u2014and CEOs Are Freaking Out\u00a0\u00a0WSJ",
+          "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc05ZSUpicDl1Nm1EZlItSkMweWNTZXNFd1NNandkY2htYU1zRXBHS01kRGw0TFVlRy12aGlDVDdMSTNXYllHQ19vR3ZGSlZaSHhPZW9tVGtPMGtjaXFDTnJkWG1KRzZDMF84UUx4U2FGNmRDT1BzWWVWY0ZaM0xadzAtT0xveXpEZEJLZ2FzVkducTFkV2hORkFnSVN1QTZrSktDQmsyT2ZUZ2draXc?oc=5"
+        }
+      },
+      "featured_category": "Identity Theft Using Leaked PAN & Aadhaar"
+    },
     {
       "date": "2026-12-19",
       "regions": {
@@ -1334,52 +1380,6 @@
         }
       },
       "featured_category": "Lottery & KBC Lucky Draw WhatsApp Scams"
-    },
-    {
-      "date": "2026-11-18",
-      "regions": {
-        "India": {
-          "headline": "Digital Arrest Scams: Why Do People Still Fall For Them? - Sify News",
-          "summary": "Digital Arrest Scams: Why Do People Still Fall For Them?\u00a0\u00a0Sify News",
-          "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWVRrRHRZMlMyVjhTOTJpRzhQQ2t4NHlJVzJMRTBLdjlNeUo4Z2lvbjZnclZWc2F3WXI2RzVzUXEtMmJxcGhqYlBlWlE3c0ZHY01mUFN1emx4U3RpMGdsZVpsUzZfNFNEY1h4amVaU0o1N29hd0NzQ0w4Qi1rOHVScDNYOFpSd2hRVDF4TEVB?oc=5"
-        },
-        "North America": {
-          "headline": "Cyberattack Hits 178 Major Websites Including CNN and Zoom in Bid to Steal Crypto, Infect iPhones - Homeland Security Today",
-          "summary": "Cyberattack Hits 178 Major Websites Including CNN and Zoom in Bid to Steal Crypto, Infect iPhones\u00a0\u00a0Homeland Security Today",
-          "source": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObDRWTTUycnFtNlRqSU9PQVpibEVNRlVjQlJnenpVMlhpb3BaWmJUY3NsbVdRVnJ5SUtSVlZ0TWVseHJPdXZ4Y0FYekJwWFV0U09ib0d6eVpWNVhoUU8xdkt5VHlRYU5rWi1uSWJqMFZpckNHRl9yQnpWdGdsaFNrNURzeXU0LUlCS0pjb0tFbEtEU0ZXX0swLUhla0R1VTNuV01paXdleWQ0YzB5UmxOdmFoc0JidWFqc0FaSUd5M0pvMllQdG53aFpMVkRiX05jZXhTdXdUUjBSQml0akFtYzBwTWFrWVZjRmt3?oc=5"
-        },
-        "South America": {
-          "headline": "Cybersecurity in Latin America 2026 - RSM Global",
-          "summary": "Cybersecurity in Latin America 2026\u00a0\u00a0RSM Global",
-          "source": "https://news.google.com/rss/articles/CBMie0FVX3lxTE96MGxpdURNZkYtQXRmMXoyY0NDSjdBMTdUbE1RaEF6dHl1NzFyTUhvMzdwRF91SUtraFRIMnB0bEhfWTBQOWVVT3NSRGxjSWVTZi15b1JHYmRON1QxeEZLNVI3U1d5YkMycVNhcVVEQ2JpOVFVT09sWXNPQQ?oc=5"
-        },
-        "Europe": {
-          "headline": "British hacker who stole $11m through text message scheme jailed for six years in US - BBC",
-          "summary": "British hacker who stole $11m through text message scheme jailed for six years in US\u00a0\u00a0BBC",
-          "source": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tWWVONC12Z0UwS2Z2amlhblRIRW1GdlF2RVowc2gyWWo0NktONXdDdkYzX0hFTDdwajZxZFNfMWZEY1BNRVBZSkZoSlUtNEQ5emF3OVlwTHZqQTg?oc=5"
-        },
-        "Singapore": {
-          "headline": "Police Advisory On Resurgence Of Phishing Scams Impersonating Courier Companies Via Apple Imessage - Singapore Police Force",
-          "summary": "Police Advisory On Resurgence Of Phishing Scams Impersonating Courier Companies Via Apple Imessage\u00a0\u00a0Singapore Police Force",
-          "source": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRVNXZm1XaTZvcjI2WV9UZVVRcWxCS0VzWkRwUWo0VG9zU2pjWFYxUEVvR1B4NkpiZk9tekJVSUVwYUtEZ3l3WFJRN2dBekhlYXlvdTFsQjJZcTNpV2FVYU5CNEJOSVRDTU5ncFFUbnFpTU9PYzJEQ0gwMS1hWUtnWWt6YUpyb3pUOXZiV2Fvb25yR19kT2twVlNpY0duSjlUNjRMM2FsMk9BTVV2OFRuN1c5TDhOS20wdDZkM0FwWFNieVlhMXZtU0l3VzlUVWpZUDR3?oc=5"
-        },
-        "China": {
-          "headline": "India joins US, China, Russia, ASEAN in pledging coordinated global crackdown on online scams - Deccan Herald",
-          "summary": "India joins US, China, Russia, ASEAN in pledging coordinated global crackdown on online scams\u00a0\u00a0Deccan Herald",
-          "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcm9CWkFEeExvWnlza0RLN2ZVcTdJVEJiU0xqY0kyaE9mbTBKSVNMTmR3Nm5jWGptMWhabWNkaFkwTkRqbXlLMUhHajRnOWNjdm1DQ0dhdE9ndGRPRjVJaDRzSnlYV1RtVDVuWEJDeEJGaHlWWk9rT3pvQzFwMDdqbXQ5bmd6RF92N2d4WGozaHlsU1VaMlViNFlxb29pS2lvb0M3cUIyNnptTW5hZGVLZDNfM0J1MW9aQnRmZ2tzQzc1UQ?oc=5"
-        },
-        "Japan": {
-          "headline": "Behind Japan\u2019s Warnings of a Cyber Crisis - Recorded Future",
-          "summary": "Behind Japan\u2019s Warnings of a Cyber Crisis\u00a0\u00a0Recorded Future",
-          "source": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5MZUlFUjFUUTlZRjdpYm9HR2JsQ2J5a1dCSkVQU1h2NVM2XzBBX1M5UnFaMzl2cExoekRwVnlqN3hRejBnbVE2cHpnVlhlclFKMHRpWDNma05idzdPMGxjSTFTRXlIQTYyYzRER0dqOFI?oc=5"
-        },
-        "Rest of the World": {
-          "headline": "Hacks, AI or just overdue updates - why have there been so many outages? - BBC",
-          "summary": "Hacks, AI or just overdue updates - why have there been so many outages?\u00a0\u00a0BBC",
-          "source": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XUVdJMTFGMzgwRkstWHdGZUFyNllaUmRjbnVWalFzN1lyenUyWGZORUEwVkhOX1B1WEFpOU5hc2VXcHhUaHd4MmhYWjNjMDdkSXh0YW9SYW40ZFU?oc=5"
-        }
-      },
-      "featured_category": "Fake Delivery Address Confirmation Links"
     }
   ]
 }
