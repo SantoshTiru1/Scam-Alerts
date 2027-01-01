@@ -1,6 +1,52 @@
 {
-  "updated_at": "2026-12-31 13:31 UTC",
+  "updated_at": "2027-01-01 13:59 UTC",
   "history": [
+    {
+      "date": "2027-01-01",
+      "regions": {
+        "India": {
+          "headline": "New Year 2027 scam alert: Digital arrest calls, malcious APK files, fake investment offers and UPI frauds - The Economic Times",
+          "summary": "New Year 2027 scam alert: Digital arrest calls, malcious APK files, fake investment offers and UPI frauds\u00a0\u00a0The Economic Times",
+          "source": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQOFZpcjkyS3hkcUJ2ZFo0a2pBZU1WcHlYX1NqMV8zczhpcXpfeVN2V0JJWG16YlktbjRBWUlPTV9pcUhaSV9XNXNPZDl5Z0dsa20tY3htZnYxZ2h0NkJKMU5qWWtRS3VnaHRPcTBMV2FRa1hNUG5IR2c0d3drWmc2MTIxUWRwVUstYVJBalp5NnhBNHB1dXlxQ1hIVnY2VlAyWGxBZHp1MVViSkFJcE9IcjJ1STVTN2ZacFRFUU9BUno2enBvYjlVZU55N0IzTV9hNE9ZQTYzSFhTeWlkWEc3NUpXN3QwVnJBb0ZnQ0ZuRU03cTNycWFOT3l6Zk5LNTdsN3ZjV1JtNHVHdXpWLXdDSGd5bVF6aEVBODJ2YWlqc3hrQdIBpwJBVV95cUxPX2VxV0RfM1pHMWhQdkVMR3BfOWZMQWFJLXN3QXlWclhpZUt6anJUNmpXWDV3RXBvUExaUFBlX0hSejlYNmhTb0gwRUE0SEVwdllMSnRTWFNmQjNIbjh2Q24yejZVOTNZZXhRY09Dam5MOExJR0NReWJLbDZvT2x2VXUzS0pCSlM3UmJxb3c1YllYbDcxRWphUUpwamJac3pRVWpyNmZWQi1QY3J1V0w1TElmLUo0SHYwLVBEdkowQUNlc1hJVTZNUEE1ZmFhazl4N0FWVGtfNTQyNkt1OEJDVktoTFUzbWlqZVZIRVNVSHBrQkJzQXVLems3Ny1SN0VWaDVrV0VMUmNKbjJSVGE0aFJQSzNGVW1OUzlxcm9fLXUtNkhVeTdr?oc=5"
+        },
+        "North America": {
+          "headline": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts - The Hacker News",
+          "summary": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts\u00a0\u00a0The Hacker News",
+          "source": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ1JJUE5XV1RCLWtVVHlOVDRBVkNrY3JTTmd6VHlIeHBlVnp1dzF0dDF5eGd1OHk5Sk5PYURPcWYzcHdmQ0lQQ3pwcElqUjFLLVlyX2sxLVRuT212R191UkhlQUlWR2xXS3NmUHEzWEFDUkZzdDVpdWhPWUgyMXd3NA?oc=5"
+        },
+        "South America": {
+          "headline": "Building a Safer Mobile Future for Latin America - GSMA",
+          "summary": "Building a Safer Mobile Future for Latin America\u00a0\u00a0GSMA",
+          "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcG10SjFyT21qUUhMUE04NElSTFZJTHduRW5NMUVzWFNjTUM3UnQ2ZFNvaDBmWUlDOC1DYlU2WFdVeTJYallSb2ZrQklHTG8tUWl4MHNhSXIydDNJT2NpeGpnakEtaDh2STEzV1oyZ3F4WE1PZGFnRjd2bHphSnhrc2dqVUhCbWhPRUxtMEE4ajVoMEZ6c2s1cEt5ZFU3U3I0N1pnX21HOEJtQ0trV3lIdXNOOGlRbzV6SE5vdE1Qa0xjN3A4OXc?oc=5"
+        },
+        "Europe": {
+          "headline": "India\u2019s banks battle cyber attacks and online scams - BBC",
+          "summary": "India\u2019s banks battle cyber attacks and online scams\u00a0\u00a0BBC",
+          "source": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mNzFFOVRvLXB1X1ZSeDBjYndOcmZ2cXM5cmdqemxzaG9zR21CNmFfazZuRkFKeVhZeU9RX3N2N2lPalBLMngzaUJXMnBDaS1jcmt4cFdMWjdDR1U?oc=5"
+        },
+        "Singapore": {
+          "headline": "Police Advisory On Exploitation Of Apple Imessage By Scammers; More Than 30,000 Scam Accounts Disrupted - Singapore Police Force",
+          "summary": "Police Advisory On Exploitation Of Apple Imessage By Scammers; More Than 30,000 Scam Accounts Disrupted\u00a0\u00a0Singapore Police Force",
+          "source": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUU8yUldtd3dyeU5FQWc5TnZtbEdfVkpCaUNqeS05R2FzUlhaMFA5SDVjTENhZHdUVXdDSS1ZZ001Y3RiZnAyXzVhMWRaN3lwMG1zcWRLRzQ5TUlZWFE1cWxxdnlLLThPcjBxXzNHVm9MNWEtU3k5ZllrX2wzYVJfNHlZN01DLVhNaVAtS2NwYmFoVWxYOHRZbTRvYk1lcUt1Z0s2dG5OTVkxenJyWnVtX1JCWUR2ajJ0aEhZ?oc=5"
+        },
+        "China": {
+          "headline": "Finance Crimes Agency Will Examine China-Linked Scam Networks - Legis1",
+          "summary": "Finance Crimes Agency Will Examine China-Linked Scam Networks\u00a0\u00a0Legis1",
+          "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBNREdpWkFwOE5DbjY3SXlpNGt1S2daWENqMHQyYkFxQjB4LVV6N2J3V3ZhUU01VkpFcEJoU0xyU1NEMDhrVlVjVEFCX08xSGgwb3JFNTkxektoS09HdS16SmdFSk10bkFvQVRXTUd2U25Wa2N5cC1SZ2NOd2hSdw?oc=5"
+        },
+        "Japan": {
+          "headline": "KFC Japan Data Breach May Affect Up to 17 Million - Bitdefender",
+          "summary": "KFC Japan Data Breach May Affect Up to 17 Million\u00a0\u00a0Bitdefender",
+          "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRnp1bTRsb0VCWVcwMnV4S0RSdEp5M1c5ZlExOUJFelhMWXNOZmJCNzhCV21zNkpoenB1R0pGbFQ5djFadzhBS2xvVUdMRXBVcWhqNVVrVHNCbWRuaXY5MEp1OEwzNEE0bGNPYXRLZXI0V2ctV21sQk1zUWZFaTN2ZDFyYUwwWFdiaFFQdEIyUV9IWXltdlhzNl84OFFDWXlYY1NlYUtR?oc=5"
+        },
+        "Rest of the World": {
+          "headline": "\"Cyber winter\" is here, experts warn, as AI-driven attacks surge worldwide - CBS News",
+          "summary": "\"Cyber winter\" is here, experts warn, as AI-driven attacks surge worldwide\u00a0\u00a0CBS News",
+          "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVnN3ZkFJb2ZCVGVKU1p1cG5Ed2poT3RscWFLbEVTNHhTUUY0OXhlYzdNQWxLcklLWTRBamtxcXRVMjBwaHhNVFAyd0EtZjAwdXBNcG5SazJvUnljbnJtOWhnT1dtNWhGRzcyMFNhUFcxd3VDT3ZUb2kxa2tVWTktXy1GNGdDS2c?oc=5"
+        }
+      },
+      "featured_category": "Fake Bank KYC Update SMS Links"
+    },
     {
       "date": "2026-12-31",
       "regions": {
@@ -1334,52 +1380,6 @@
         }
       },
       "featured_category": "Credit Card Reward Points Phishing"
-    },
-    {
-      "date": "2026-11-30",
-      "regions": {
-        "India": {
-          "headline": "Cybercriminals aim bigger targets - The New Indian Express",
-          "summary": "Cybercriminals aim bigger targets\u00a0\u00a0The New Indian Express",
-          "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWXE4Znd5OElPSktMbEJDTEFDS0p6S0dRbFd1djlXQ2VmSjYtOUpVOGNGX1VHcDdtS19ZTjV4WXVBMlptLXh0MXJpOURaRS1lejF6RkU4NHJBMnRhUWhsdE82dF9SVjRfWFdxRjVfREs2ajVXdERad3gzeUttbHR3d1Njd20yeTJoeTBiOXo4UnpiODFzTTE4Z2NadUPSAaoBQVVfeXFMTk8xSTVLOU1iNmdtQXJUSXBxYjBwU1NVdHJ2QVZmU0hIcTVzX2x3MFgtLUxPRnNPcTVSRzMtV25Ha21idm9aWEFfTGpYcnAzU2FXZTc5cl8tOTBvajNvQUd3VG80LXZPc3EzVVdfa3lrSjUzbDRmZWltVHB3UGszbDZiekczbkc0bnlsb1Yta1B0Q0g4Nkk3eVI5RXRSV2dWZHFMeHpvRXM5WkE?oc=5"
-        },
-        "North America": {
-          "headline": "EXCLUSIVE: Hackers breach US Air Force flagship Cloud One computing platform - Reuters",
-          "summary": "EXCLUSIVE: Hackers breach US Air Force flagship Cloud One computing platform\u00a0\u00a0Reuters",
-          "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQnhWb2oyc2Qta3k0bUhwbGZTcWZMREZ0VU41eVNZWDJZTDlBcmMxZzFrLXlmVGJpUHBRbVdBRlNoQU9lWUlIcVpMcXQwWWpyYVJ2eDJQa1ZvNFU5MUFHLWdpQW1BVloyUW5lTUlVSlFpLXJwVHNLMl9fQnBFTTNnemY4Q0JiUkN3SXFndG1pX1l1TmdySFJDOHJlWC1fMnE3cjlaVFB5M1hWbU0?oc=5"
-        },
-        "South America": {
-          "headline": "Building a Safer Mobile Future for Latin America - GSMA",
-          "summary": "Building a Safer Mobile Future for Latin America\u00a0\u00a0GSMA",
-          "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcG10SjFyT21qUUhMUE04NElSTFZJTHduRW5NMUVzWFNjTUM3UnQ2ZFNvaDBmWUlDOC1DYlU2WFdVeTJYallSb2ZrQklHTG8tUWl4MHNhSXIydDNJT2NpeGpnakEtaDh2STEzV1oyZ3F4WE1PZGFnRjd2bHphSnhrc2dqVUhCbWhPRUxtMEE4ajVoMEZ6c2s1cEt5ZFU3U3I0N1pnX21HOEJtQ0trV3lIdXNOOGlRbzV6SE5vdE1Qa0xjN3A4OXc?oc=5"
-        },
-        "Europe": {
-          "headline": "Teenager suspected of leading KillSec ransomware group as law enforcement seizes servers and leak site - Europol",
-          "summary": "Teenager suspected of leading KillSec ransomware group as law enforcement seizes servers and leak site\u00a0\u00a0Europol",
-          "source": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOTnNvT1lkQW9IbUhmSW01TVBOZE5Ca2llTzE0cktpdEczTm1GMGt3eHJ2OUlWY1M1SFN6V2h6NHB5OTZwN08zNWJudzFRRVFFREYxMDRjZlhuMHdlUTdTQ0xabzlSaGNZQnJQcVBRR0lIZ0daMVR5czFieVM0TXZIWDJac01TRERNOGJzM1U0WXVlZkZvWG1TRjNLcndkd0gtUmZhUUZsTFdqcFhPQ05FZE55U0F5aFhzQXpObVZpNjhPWkFvR01mVnAwN0wxaTNvQ0RpaEpDMGRBREJySFdlNEFha2s2TldmbVBz?oc=5"
-        },
-        "Singapore": {
-          "headline": "Police Advisory On Exploitation Of Apple Imessage By Scammers; More Than 30,000 Scam Accounts Disrupted - Singapore Police Force",
-          "summary": "Police Advisory On Exploitation Of Apple Imessage By Scammers; More Than 30,000 Scam Accounts Disrupted\u00a0\u00a0Singapore Police Force",
-          "source": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUU8yUldtd3dyeU5FQWc5TnZtbEdfVkpCaUNqeS05R2FzUlhaMFA5SDVjTENhZHdUVXdDSS1ZZ001Y3RiZnAyXzVhMWRaN3lwMG1zcWRLRzQ5TUlZWFE1cWxxdnlLLThPcjBxXzNHVm9MNWEtU3k5ZllrX2wzYVJfNHlZN01DLVhNaVAtS2NwYmFoVWxYOHRZbTRvYk1lcUt1Z0s2dG5OTVkxenJyWnVtX1JCWUR2ajJ0aEhZ?oc=5"
-        },
-        "China": {
-          "headline": "US presses China over alleged scam bosses despite growing police cooperation - South China Morning Post",
-          "summary": "US presses China over alleged scam bosses despite growing police cooperation\u00a0\u00a0South China Morning Post",
-          "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYWZ2dFMzaGg1SHhQVXBEY1pxVmRpMzZGeDA2Wk9uYXJTOTI4Wk14NFlzSjF1U0tfS1J4dV9WY01uOThHUEdhT0RiWXJqd25MUW5qb2pNWHJmUHJyRFp3Y1ZteXFNcDBjMVZ3SlJSRXZPS252TzRucFNFd3dCbnZvbmlacnBPclUyUzBKTTVnZFk1TUY4V1dzUnJBRWp6d014OTkwR2hoMUtWMEFhcDlpOERxWnhsZkNSa3VVMld30gG-AUFVX3lxTFA3R1ZaTjhtTy1aZjJvVjAzZlF5R0dDWG1TRDh2VEdUbUR1M2w3djQyTWVSQWF5b3ctcUswY3JKV2FTbGc2SFVzek5VYlFJNFVtTlQtQ1QxLUMxWXIyQ2pwNVF2ZE92SHhsVWF1YWdkVWU0SUpXWm8xcjI1ZUFQVk5WYUh6YUNzM2RJaUJKVVBoNkRyeWpLN3hhcGJLQXNWa2FxenlEUGpOLXh5WlUxQlc4TGN6QjhyYWV5UW9hV3c?oc=5"
-        },
-        "Japan": {
-          "headline": "New Balance Japan Data Breach Exposes 3.74 Million Customer Records After KARTE Cyberattack - CyberSecurityNews",
-          "summary": "New Balance Japan Data Breach Exposes 3.74 Million Customer Records After KARTE Cyberattack\u00a0\u00a0CyberSecurityNews",
-          "source": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aWW1HSmdEY3c1WnR4VkJxc1BMSVkyOVdSRjMyVmdLVW1ENzRXYUZjMFlnTUx4YU5BcURreERMdDE4RDd3Q3dXYk9ac25WU1RqS1U2S0xGSlEzcVpycFI1dmwtMjg5a3R3QUpWSNIBckFVX3lxTE1qUFdBUThfUlpvbXZZSUNBbUF0cy1nS2x2cGRzc043SUdNZzZPeDd5SFJyOU55TXhlLXhUSnhMSTdlVjFaMzBMX0I1ak1LNDBHZk1hTmxienF2eHM0ODljYVgzaWluN1VJUmVXQWFpNlFCUQ?oc=5"
-        },
-        "Rest of the World": {
-          "headline": "4 key steps to tackling AI-fuelled cyber fraud - World Economic Forum",
-          "summary": "4 key steps to tackling AI-fuelled cyber fraud\u00a0\u00a0World Economic Forum",
-          "source": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSm1SUGdmODFyakFBZy1COWZPeDZTNUVjT2ZCQzF2dWxzYkFYSlVCRHpEM0E2SzUzdTZDWFdqVGd5M1JPTDFjRmJCNzlfR2JYaTZSNjhISUV2RmE1M0dXTDZXVGFzYWc3clB3MDdIa3FXa0xFc2NsVndjMUJESXJLQg?oc=5"
-        }
-      },
-      "featured_category": "Illegal Betting & Online Casino Scams"
     }
   ]
 }
